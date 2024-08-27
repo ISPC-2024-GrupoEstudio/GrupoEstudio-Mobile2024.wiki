@@ -2,12 +2,92 @@
 
 ## Resumen
 
+Se realizó una meet planning el 24/8/2024. Durante la reunión, se discutieron los criterios del nuevo Sprint 0. Se planteó realizar la estructura básica de GitHub, que incluye la creación de la estructura base de páginas de la wiki, tales como la página de participantes, la planificación, la sección de dailies, y la página de requerimientos funcionales IEEE830, que fue enlazada a un archivo en Google Drive. Además, se realizó el primer commit con el título del proyecto en el archivo README.md. Se estructuró el proyecto Kanban en GitHub Projects, y se creó el milestone correspondiente al Sprint 0. Se discutieron las nuevas tecnologías a utilizar, Android Studio y Java, así como las primeras dudas al respecto. También se abordó la definición del Producto Mínimo Viable (MVP) para la aplicación que se desarrollará. Finalmente, se asignaron tareas para llenar la hoja de cálculo de historias de usuario y completar con la primera información el documento IEEE830.
+
 ## Detalles
 
 **Fecha:** 18/4/2024
 
 **Integrantes:**
+-  **José Emiliano Arce**  
+   GitHub: [emiliano1191](https://github.com/emiliano1191) - Desarrollador
+
+- **Florencia Castelucci**  
+   GitHub: [FlorCastelucci](https://github.com/FlorCastelucci) - Scrum master
+
+- **Cristina Coradini**  
+   GitHub: [wils09](https://github.com/wils09) - Desarrollador
+
+- **Florencia Noel Carrillo**  
+   GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo) - Desarrollador
+
+- **Marcos Córdoba**  
+   GitHub: [Markitohh](https://github.com/Markitohh) - Desarrollador
+
+- **Valentina Balladares**  
+   GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador
+
+- **Taoufik Saidi**  
+   GitHub: [TauTech99](https://github.com/TauTech99) - Desarrollador
+
+- **Javier Carranza**  
+   GitHub: [JavierCarranza0101](https://github.com/JavierCarranza0101) - Desarrollador
+
+- **Valentina Angeletti**  
+   GitHub: [ValeAngeletti](https://github.com/ValeAngeletti) - Desarrollador
+
+- **Milena Nicole Gimenez**  
+   GitHub: [MilenaGimenez](https://github.com/MilenaGimenez) - Desarrollador
 
 ## Discusión:
+Durante la reunión se discutió lo siguiente:
+
+- **Estructura de GitHub:**
+
+Se acordó la estructura básica del repositorio en GitHub.
+Se creó la estructura base de la wiki, incluyendo las páginas de Participantes, Planning, Daily Meetings, y Requerimientos Funcionales IEEE830.
+
+- **Primer Commit:**
+
+Se realizó el primer commit en el repositorio con el título del proyecto en el archivo README.md.
+Estructura de Proyecto Kanban:
+
+Se configuró la estructura del proyecto en el tablero Kanban de GitHub Projects.
+
+- **Milestone del Sprint 0:**
+
+Se creó el milestone correspondiente al Sprint 0.
+
+- **Nuevas Tecnologías:**
+
+Se discutieron las nuevas tecnologías que se van a utilizar: Android Studio y Java.
+Se abordaron las primeras dudas sobre estas herramientas.
+
+- **Producto Mínimo Viable (MVP):**
+
+Se discutió y definió lo que será el Producto Mínimo Viable de la aplicación móvil.
+
+- **Asignación de Tareas:**
+
+Se asignaron tareas para completar la hoja de cálculo de historias de usuario.
+Se acordó llenar con la primera información el documento IEEE830.
 
 ## Acciones:
+
+Se llevaron a cabo las siguientes acciones:
+
+- **Estructura Básica de GitHub:**
+
+Se creó la estructura de la wiki y se enlazó la página de Requerimientos Funcionales con un documento en Google Drive.
+
+- **Primer Commit:**
+
+Se realizó el primer commit con el título del proyecto.
+
+- **Milestone y Kanban:**
+
+Se configuró el tablero Kanban y se creó el milestone del Sprint 0.
+
+- **Asignación de Tareas:**
+
+Se asignaron tareas específicas para completar la hoja de cálculo de historias de usuario y el documento IEEE830.
