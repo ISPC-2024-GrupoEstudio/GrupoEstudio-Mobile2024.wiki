@@ -17,3 +17,5 @@
 * Javier Carranza
 * Valentina Angeletti
 * Milena Nicole Gimenez
+
+# Daily del 28 de agosto de 2024
