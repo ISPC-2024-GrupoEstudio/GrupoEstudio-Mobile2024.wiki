@@ -7,7 +7,7 @@
 Esta wiki documenta el desarrollo de PetBoutique App, una aplicación móvil diseñada para mejorar la experiencia de compra de productos para mascotas en la tienda PetBoutique. Este proyecto se desarrolla para el modulo Programador de Aplicaciones Móviles - TSDWAD - Cohorte 2023, y tiene como objetivo aplicar conceptos de desarrollo de software móvil usando tecnologías como Android Studio y Java, utilizando el marco de trabajo Scrum.
 
 ### Propósito del Proyecto
-El principal propósito de este proyecto es demostrar la capacidad de diseñar, implementar y desplegar una aplicación móvil funcional que responda a las necesidades de un negocio específico. A través de este proyecto, hemos puesto en práctica conocimientos adquiridos desarrollo en Android Studio, manejo de bases de datos, integración de APIs, etc.
+El principal propósito de este proyecto es demostrar la capacidad de diseñar, implementar y desplegar una aplicación móvil funcional que responda a las necesidades de un negocio específico. A través de este proyecto, hemos puesto en práctica conocimientos de desarrollo en Android Studio, manejo de bases de datos, integración de APIs, etc.
 
 ### Estructura de la Wiki
 En esta wiki se dispone documentación exhaustiva del proyecto, organizada de la siguiente manera:
