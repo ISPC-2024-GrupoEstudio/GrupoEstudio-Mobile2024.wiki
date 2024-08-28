@@ -19,3 +19,22 @@
 * Milena Nicole Gimenez
 
 # Daily del 28 de agosto de 2024
+
+**Resumen** Se redactaron las issues y el tablero Kanban con las Historias de Usuario para desarrollar desde el Sprint 0. se terminaron de redactar contenidos para el documento IEEE830.
+
+
+**Detalles**
+
+- **Fecha:** 28/08/24
+
+- **Integrantes: ** 
+* Florencia Castelucci
+* Florencia Noel Carrillo
+* Milena Nicole Gimenez
+* Taoufik Saidi
+* Javier Carranza
+* Cristina Coradini
+* Valentina Angeletti
+* José Emiliano Arce
+* Marcos Córdoba
+
