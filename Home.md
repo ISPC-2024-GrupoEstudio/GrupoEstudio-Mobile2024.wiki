@@ -12,7 +12,7 @@ El principal propósito de este proyecto es demostrar la capacidad de diseñar, 
 ### Estructura de la Wiki
 En esta wiki se dispone documentación exhaustiva del proyecto, organizada de la siguiente manera:
 
-### [Reuniones Daily Scrum](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Especificaci%C3%B3n-de-requisitos-de-software.)
+### [Reuniones Daily Scrum](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Daily's-Scrum)
 
 ### [Especificación de requisitos de software.](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Especificaci%C3%B3n-de-requisitos-de-software.)
 
