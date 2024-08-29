@@ -14,6 +14,8 @@ En esta wiki se dispone documentación exhaustiva del proyecto, organizada de la
 
 ### [Reuniones Daily Scrum](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Daily's-Scrum)
 
+### [Planilla Excel de Historias de Usuario](https://docs.google.com/spreadsheets/d/1lzYOixb9s8-9JMqcUpK_f9RSVz8hJDr9/edit?usp=sharing&ouid=116996129219899630188&rtpof=true&sd=true)
+
 ### [Especificación de requisitos de software.](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Especificaci%C3%B3n-de-requisitos-de-software.)
 
 ### [Participantes](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Participantes)
