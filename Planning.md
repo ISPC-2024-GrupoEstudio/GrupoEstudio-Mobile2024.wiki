@@ -6,7 +6,7 @@ Se realizó una meet planning el 24/8/2024. Durante la reunión, se discutieron 
 
 ## Detalles
 
-**Fecha:** 18/4/2024
+**Fecha:** 24/8/2024
 
 **Integrantes:**
 -  **José Emiliano Arce**  
