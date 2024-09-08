@@ -91,3 +91,54 @@ Se configuró el tablero Kanban y se creó el milestone del Sprint 0.
 - **Asignación de Tareas:**
 
 Se asignaron tareas específicas para completar la hoja de cálculo de historias de usuario y el documento IEEE830.
+
+# Meet Planning - 7/9/2024
+
+## Resumen
+
+En esta meet planning se analizaron y plantearon los puntos que pedían del Sprint 1, charlamos sobre eso y algunas dudas al respecto, se crearon las TKS correspondientes para pasarlas al tablero de proyecto en GitHub, nos asignamos la que queríamos realizar, subimos la estructura principal de Android Studio para que el resto de compañeros la clone, compartimos entre nosotros aprendizaje de cómo clonar y trabajar con GitHub en Android Studio, tema de commits y demás. Se puso un plazo para el miércoles siguiente tengamos algo hecho así empezar a subir, se planteó llenar la plantilla de test cases para el miércoles también.
+
+## Detalles
+
+**Fecha:** 24/8/2024
+
+**Integrantes:**
+
+- **José Emiliano Arce**
+  - GitHub: [emiliano1191](https://github.com/emiliano1191) - Desarrollador
+
+- **Florencia Castelucci**
+  - GitHub: [FlorCastelucci](https://github.com/FlorCastelucci) - Scrum master
+
+- **Cristina Coradini**
+  - GitHub: [wils09](https://github.com/wils09) - Desarrollador
+
+- **Florencia Noel Carrillo**
+  - GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo) - Desarrollador
+
+- **Marcos Córdoba**
+  - GitHub: [Markitohh](https://github.com/Markitohh) - Desarrollador
+
+- **Valentina Balladares**
+  - GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador
+
+- **Taoufik Saidi**
+  - GitHub: [TauTech99](https://github.com/TauTech99) - Desarrollador
+
+- **Javier Carranza**
+  - GitHub: [JavierCarranza0101](https://github.com/JavierCarranza0101) - Desarrollador
+
+- **Valentina Angeletti**
+  - GitHub: [ValeAngeletti](https://github.com/ValeAngeletti) - Desarrollador
+
+- **Milena Nicole Gimenez**
+  - GitHub: [MilenaGimenez](https://github.com/MilenaGimenez) - Desarrollador
+
+## Discusión
+
+- Análisis y planteamiento de los puntos del Sprint 1.
+- Creación de TKS para el tablero de proyecto en GitHub.
+- Asignación de tareas.
+- Subida de la estructura principal de Android Studio.
+- Compartición de conocimientos sobre clonar y trabajar con GitHub en Android Studio.
+- Establecimiento de plazos para avances y test cases.
