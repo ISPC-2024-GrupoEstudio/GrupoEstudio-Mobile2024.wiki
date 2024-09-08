@@ -142,3 +142,9 @@ En esta meet planning se analizaron y plantearon los puntos que pedían del Spri
 - Subida de la estructura principal de Android Studio.
 - Compartición de conocimientos sobre clonar y trabajar con GitHub en Android Studio.
 - Establecimiento de plazos para avances y test cases.
+
+
+## Acciones
+
+- Subir avances de desarrollo para el miércoles siguiente.
+- Llenar la plantilla de test cases para el miércoles.
