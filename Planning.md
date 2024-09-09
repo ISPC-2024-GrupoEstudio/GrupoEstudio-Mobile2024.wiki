@@ -100,7 +100,7 @@ En esta meet planning se analizaron y plantearon los puntos que pedían del Spri
 
 ## Detalles
 
-**Fecha:** 24/8/2024
+**Fecha:** 7/9/2024
 
 **Integrantes:**
 
