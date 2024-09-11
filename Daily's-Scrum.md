@@ -38,3 +38,22 @@
 * José Emiliano Arce
 * Marcos Córdoba
 
+# Daily del 11 de septiembre de 2024
+
+**Resumen** Se revisaron items a corregir de Sprint 0. Se realizó merge en fragmentos del proyecto. Distribución de tareas correspondientes a Sprint 1.
+
+
+**Detalles**
+
+- **Fecha:** 11/09/24
+
+- **Integrantes: ** 
+* Florencia Castelucci
+* Florencia Noel Carrillo
+* Taoufik Saidi
+* Javier Carranza
+* Cristina Coradini
+* Valentina Angeletti
+* José Emiliano Arce
+* Milena Nicole Gimenez
+
