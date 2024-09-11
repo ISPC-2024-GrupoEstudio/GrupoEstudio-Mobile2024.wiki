@@ -21,3 +21,4 @@ En esta wiki se dispone documentación exhaustiva del proyecto, organizada de la
 ### [Participantes](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Participantes)
 
 ### [Planning](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Planning)
+### [Testing](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Testing)
