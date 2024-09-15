@@ -10,21 +10,21 @@
 4. **Florencia Noel Carrillo**  
    GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo) - Desarrollador
 
-5. **Marcos Córdoba**  
-   GitHub: [Markitohh](https://github.com/Markitohh) - Desarrollador
-
-6. **Valentina Balladares**  
-   GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador
-
-7. **Taoufik Saidi**  
+5. **Taoufik Saidi**  
    GitHub: [TauTech99](https://github.com/TauTech99) - Desarrollador
 
-8. **Javier Carranza**  
+6. **Milena Nicole Gimenez**  
+   GitHub: [MilenaGimenez](https://github.com/MilenaGimenez) - Desarrollador
+
+7. **Javier Carranza**  
    GitHub: [JavierCarranza0101](https://github.com/JavierCarranza0101) - Desarrollador
 
-9. **Valentina Angeletti**  
+8. **Valentina Angeletti**  
    GitHub: [ValeAngeletti](https://github.com/ValeAngeletti) - Desarrollador
 
-10. **Milena Nicole Gimenez**  
-   GitHub: [MilenaGimenez](https://github.com/MilenaGimenez) - Desarrollador
+9. ~~**Marcos Córdoba**~~ 
+   ~~GitHub: [Markitohh](https://github.com/Markitohh) - Desarrollador~~
+
+10. ~~**Valentina Balladares**~~
+   ~~GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador~~
 
