@@ -57,3 +57,21 @@
 * José Emiliano Arce
 * Milena Nicole Gimenez
 
+# Daily del 14 de septiembre de 2024
+
+**Resumen** Se resolvieron problemas de GIT y problemas con ramas para subir en integrantes del equipo. Se revisaron las activitys y fragments desarrollados hasta el momento, y se planteo ir terminando los faltantes. Se acordó actualizar el backend para agregarle lo necesario para el funcionamiento de la app. movil. 
+
+
+**Detalles**
+
+- **Fecha:** 14/09/24
+
+- **Integrantes: ** 
+* Florencia Castelucci
+* Taoufik Saidi
+* Javier Carranza
+* Cristina Coradini
+* Valentina Angeletti
+* José Emiliano Arce
+* Milena Nicole Gimenez
+
