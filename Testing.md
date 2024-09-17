@@ -112,4 +112,4 @@ Se utilizó la siguiente plantilla para todos los casos de prueba:
 - **#Performance**: Evalúa el rendimiento.
 - **#Accesibilidad**: Verifica la accesibilidad para personas con discapacidades.
 
-##  [Ver la plantilla del Test Cases](https://docs.google.com/spreadsheets/d/168XNVdiUR-PFUxo5NAjGr4-yzQADiHeM/edit?usp=sharing&ouid=114726925319630721546&rtpof=true&sd=true)
+##  [Ver la plantilla completa del Test Cases](https://docs.google.com/spreadsheets/d/168XNVdiUR-PFUxo5NAjGr4-yzQADiHeM/edit?usp=sharing&ouid=114726925319630721546&rtpof=true&sd=true)
