@@ -218,3 +218,7 @@ asegurando que las vulnerabilidades sean identificadas y corregidas durante el d
 Vulnerabilidades/Prevención: Incorporación tardía de seguridad. Integrar seguridad en el
 proceso ágil asegura que los problemas se detecten y aborden de manera continua, en
 lugar de al final del ciclo de desarrollo.
+
+
+***
+
