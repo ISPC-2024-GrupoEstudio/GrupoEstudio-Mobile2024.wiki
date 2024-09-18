@@ -22,3 +22,4 @@ En esta wiki se dispone documentación exhaustiva del proyecto, organizada de la
 
 ### [Planning](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Planning)
 ### [Testing](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Testing)
+### [Retrospective](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Scrum-Retrospective)
