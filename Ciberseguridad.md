@@ -222,3 +222,119 @@ lugar de al final del ciclo de desarrollo.
 
 ***
 
+# Política de Seguridad para PetBoutique
+
+**1. Introducción**
+
+La presente Política de Seguridad establece los principios y directrices para la protección
+de la información y los activos de la aplicación PetBoutique. Su propósito es garantizar la
+integridad, confidencialidad y disponibilidad de los datos, cumpliendo con las mejores
+prácticas de seguridad y regulaciones aplicables.
+
+**2. Alcance**
+
+Esta política se aplica a todos los empleados, contratistas, proveedores y usuarios de la
+aplicación PetBoutique, así como a los sistemas y datos asociados a la misma.
+
+
+**3. Objetivos de Seguridad**
+
+* Confidencialidad: Proteger la información para que solo las personas autorizadas tengan acceso a ella.
+* Integridad: Asegurar que la información no sea alterada sin autorización.
+* Disponibilidad: Garantizar que la información y los sistemas estén disponibles para los usuarios autorizados cuando se necesiten.
+
+**4. Autenticación y Control de Acceso**
+
+* Autenticación Multifactor (MFA): Se implementará MFA para acceder a la
+aplicación y al backend, utilizando una combinación de contraseñas y métodos de
+autenticación adicionales como SMS o aplicaciones de autenticación.
+* Contraseñas: Las contraseñas deben tener un mínimo de 8 caracteres, un máximo
+de 20 caracteres e incluir una combinación de letras mayúsculas, minúsculas,
+números y caracteres especiales. Las contraseñas deben cambiarse cada 365 días y
+no se permitirá el uso de contraseñas anteriores.
+* Gestión de Sesiones: Las sesiones deben expirar automáticamente tras 15 minutos
+de inactividad y los tokens de sesión deben ser gestionados de manera segura para
+evitar secuestros de sesión.
+
+**5. Encriptación de Datos**
+
+* Encriptación en Tránsito: Toda la comunicación entre la aplicación y el servidor se
+protegerá mediante HTTPS (SSL/TLS) para garantizar la confidencialidad e
+integridad de los datos transmitidos.
+* Encriptación en Reposo: Los datos sensibles almacenados en la base de datos
+deben ser encriptados utilizando algoritmos robustos como AES-256.
+
+**6. Seguridad en la API**
+
+* Autenticación y Autorización: Se utilizarán tokens JWT o Auth0 para autenticar y
+autorizar solicitudes a las APIs. Las APIs deben validar todas las entradas del
+usuario para prevenir inyecciones y otros ataques.
+* Controles de Acceso: Solo los usuarios y servicios autorizados tendrán acceso a las
+APIs, y se implementarán controles para evitar accesos no autorizados.
+
+**7. Protección Contra Malware y Código Malicioso**
+
+* Análisis de Código: Se realizarán análisis de seguridad continuos en el código
+fuente y en las dependencias para detectar y prevenir la inclusión de código
+malicioso.
+* Actualizaciones de Seguridad: Todas las librerías y dependencias deben
+mantenerse actualizadas a sus versiones más recientes, aplicando parches de
+seguridad recomendados.
+
+8. Control de Acceso Físico
+
+* Seguridad de Dispositivos: Los dispositivos de desarrollo y producción deben estar
+protegidos mediante contraseñas seguras y acceso restringido a áreas críticas.
+* Gestión de Accesos: El acceso físico a los sistemas y datos críticos debe estar
+restringido a personal autorizado únicamente.
+
+**9. Pruebas de Seguridad y Respuesta a Incidentes**
+
+* Pruebas de Seguridad: Se deben realizar pruebas de penetración y análisis de
+vulnerabilidades regularmente para identificar y corregir posibles debilidades en la
+aplicación.
+* Plan de Respuesta a Incidentes: Debe existir un plan documentado para la
+detección, respuesta y mitigación de incidentes de seguridad, con procedimientos
+claros para manejar y reportar incidentes.
+
+**10. Protección Contra Vulnerabilidades Conocidas**
+
+* Gestión de Vulnerabilidades: Las vulnerabilidades conocidas deben ser
+gestionadas mediante la aplicación de parches y actualizaciones de seguridad de
+manera oportuna.
+* Configuraciones Seguras: La aplicación y los servidores deben estar configurados
+de manera segura desde el inicio, revisando y ajustando configuraciones
+periódicamente.
+
+**11. Respaldo y Recuperación**
+
+* Plan de Recuperación: Debe existir un plan documentado para la recuperación de
+datos y sistemas en caso de desastres, con pruebas regulares del plan de
+recuperación para asegurar su eficacia.
+* Copias de Seguridad: Se deben realizar copias de seguridad periódicas de los datos
+críticos, almacenándolas en un entorno seguro y accesible solo por personal
+autorizado.
+
+**12. Integración de Seguridad en el Proceso de Desarrollo Ágil**
+
+*Seguridad en el Desarrollo Ágil: La seguridad debe ser incorporada en cada
+iteración del desarrollo ágil, realizando revisiones y pruebas de seguridad
+continuas durante todo el ciclo de vida del desarrollo.
+
+**13. Protección de Derechos del Usuario**
+
+* Derecho al Olvido: Los usuarios tienen el derecho de solicitar la eliminación de sus
+datos personales de la base de datos de PetBoutique. El proceso para la
+eliminación de datos será implementado y gestionado de manera eficiente.
+* Botón de Arrepentimiento: Los usuarios deberán tener la opción de cancelar o
+revertir acciones significativas realizadas en la aplicación, como la eliminación de
+una cuenta, durante un período de tiempo razonable.
+
+**14. Cumplimiento Legal y Normativo**
+
+* Regulaciones Aplicables: PetBoutique debe cumplir con todas las regulaciones y
+normativas locales e internacionales relevantes para la protección de datos y
+seguridad de la información.
+* Revisiones Periódicas: La política de seguridad será revisada y actualizada
+periódicamente para asegurar su adecuación y cumplimiento con los cambios en
+las regulaciones y mejores prácticas.
