@@ -338,3 +338,78 @@ seguridad de la información.
 * Revisiones Periódicas: La política de seguridad será revisada y actualizada
 periódicamente para asegurar su adecuación y cumplimiento con los cambios en
 las regulaciones y mejores prácticas.
+
+
+***
+
+# Diseño de Autenticación con Auth0 para aplicación Pet Boutique
+
+Auth0 es una plataforma de autenticación y autorización basada en la nube que
+proporciona características diseñadas para simplificar y fortalecer la seguridad de las
+aplicaciones. A continuación, se describe la fundamentación de su elección y cómo se
+llevará a cabo la implementación en el proyecto en desarrollo.
+
+**1. Fundamentación de elección**
+
+* Seguridad Avanzada: Proporciona características de seguridad avanzadas como la
+autenticación multifactor (MFA), detección de anomalías y protección contra ataques
+de fuerza bruta. Estas características son esenciales para proteger los datos sensibles y
+garantizar que solo usuarios autorizados puedan acceder a la aplicación.
+
+* Protección Contra Amenazas: Auth0 proporciona medidas avanzadas para
+proteger contra ataques comunes como fuerza bruta y phishing, mediante la
+detección de anomalías y bloqueos automáticos.
+
+* Facilidad de Implementación: La integración es rápida y sencilla por sus SDKs y
+documentación. Permite implementar la autenticación y autorización de manera
+eficiente, reduciendo tiempo y recursos.
+
+* Integración Simplificada: Auth0 facilita la integración con aplicaciones móviles y
+sistemas backend a través de una variedad de herramientas y soporte técnico,
+reduciendo el tiempo de implementación.
+
+* Gestión Centralizada: Ofrece una plataforma centralizada para la gestión de
+usuarios, simplificando la recuperación de contraseñas y el mantenimiento de
+sesiones.
+
+* Escalabilidad y Mantenimiento: Es altamente escalable, puede crecer junto con la
+aplicación sin comprometer el rendimiento o la seguridad.
+
+* Conformidad y Protección de Datos: Cumple con diversas normativas de
+protección de datos, asegurando que la gestión de datos de los usuarios se realice de
+manera segura y conforme a las leyes vigentes.
+
+**2. Implementación**
+
+_2.1. Configuración en Auth0_
+
+* Registro de la Aplicación: registraremos nuestra aplicación en el panel de
+Auth0, configurando parámetros como el dominio, el cliente ID y el cliente
+secreto.
+
+* Configuración de Autenticación: definiremos los flujos de autenticación
+necesarios, como el inicio de sesión social y el registro de usuarios.
+
+* Definición de Reglas: configuraremos reglas y permisos según las
+necesidades de la aplicación, asignando roles específicos para acceder a ciertas
+partes de la aplicación.
+
+_2.2. Integración en la Aplicación Móvil_
+
+* SDK de Auth0: Utilizaremos el SDK de Auth0 para Android para
+implementar el flujo de autenticación en la aplicación.
+
+* Login y Registro: Implementaremos pantallas y procesos de inicio
+de sesión y registro que se comunicarán con Auth0.
+
+* Token Management: Manejar los tokens JWT proporcionados por
+Auth0 para autenticar las solicitudes en la aplicación.
+
+_2.3. Configuración del Backend (Django y MySQL)_
+
+* Validación de Tokens: Configuraremos nuestro backend en Django para
+validar los tokens JWT proporcionados por Auth0 en cada solicitud, utilizando
+bibliotecas como django-rest-framework-jwt.
+
+* Protección de Endpoints: Aseguraremos que los endpoints de la API estén
+protegidos y solo accesibles para usuarios autenticados y autorizados.
