@@ -25,6 +25,7 @@ mayor impacto y probabilidad de ocurrencia.
 **2. Políticas de Seguridad a Implementar**
 
 2.1. Autenticación y Control de Acceso
+
 Política: Implementar autenticación multifactor (MFA) para el acceso a la aplicación y al
 backend. Las contraseñas deben cumplir con requisitos mínimos de complejidad, y se
 deben emplear tokens seguros para la autenticación de usuarios.
