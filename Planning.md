@@ -148,3 +148,54 @@ En esta meet planning se analizaron y plantearon los puntos que pedían del Spri
 
 - Subir avances de desarrollo para el miércoles siguiente.
 - Llenar la plantilla de test cases para el miércoles.
+
+# Meet Planning - 3/10/2024
+
+## Resumen
+
+En esta meet planning se leyeron y analizaron las consignas para el Sprint 2. Se redactaron las TK (tareas) necesarias para desarrollar el sprint. Se subieron al repositorio como ISSUES y al tablero Kanban. Se dividieron y asignaron tareas a cada integrante del equipo. 
+Se resolvieron dudas en cuanto al entorno virtual para que todos los integrantes podamos trabajar en el mismo entorno.  
+
+## Detalles
+
+**Fecha:** 3/10/2024
+
+**Integrantes:**
+
+- **José Emiliano Arce**
+  - GitHub: [emiliano1191](https://github.com/emiliano1191) - Desarrollador
+
+- **Florencia Castelucci**
+  - GitHub: [FlorCastelucci](https://github.com/FlorCastelucci) - Scrum master
+
+- **Cristina Coradini**
+  - GitHub: [wils09](https://github.com/wils09) - Desarrollador
+
+- **Florencia Noel Carrillo**
+  - GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo) - Desarrollador
+
+- **Valentina Balladares**
+  - GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador
+
+- **Taoufik Saidi**
+  - GitHub: [TauTech99](https://github.com/TauTech99) - Desarrollador
+
+- **Javier Carranza**
+  - GitHub: [JavierCarranza0101](https://github.com/JavierCarranza0101) - Desarrollador
+
+
+## Discusión
+
+- Análisis y planteamiento de los puntos del Sprint 2.
+- Creación de TKS para el tablero de proyecto en GitHub.
+- Asignación de tareas.
+- Trabajar con el entorno virtual para correr el backend de Django.
+
+
+
+## Acciones
+
+- Cada integrante debera poder correr el backend en su sistema.
+- Tener funcionando Django en cada maquina.
+- Poder tener la conexión de cada seccion con API rest para semana siguiente.
+
