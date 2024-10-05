@@ -195,7 +195,7 @@ Se resolvieron dudas en cuanto al entorno virtual para que todos los integrantes
 
 ## Acciones
 
-- Cada integrante debera poder correr el backend en su sistema.
+- Cada integrante deberá poder correr el backend en su sistema.
 - Tener funcionando Django en cada maquina.
-- Poder tener la conexión de cada seccion con API rest para semana siguiente.
+- Poder tener la conexión de cada sección con API rest para semana siguiente.
 
