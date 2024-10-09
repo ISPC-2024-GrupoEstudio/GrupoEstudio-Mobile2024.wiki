@@ -81,6 +81,22 @@ Se utilizó la siguiente plantilla para todos los casos de prueba:
     1. Abrir la app en diferentes dispositivos y verificar el menú.
 - **Resultado Esperado**: El menú debe adaptarse en cada dispositivo.
 - **Etiquetas**: `#NoFuncional`, `#Compatibilidad`
+## TC029 - Test Automatizado de API (CRUD) usando Postman y Newman
+
+**Descripción**: Este caso de prueba automatiza la verificación de las operaciones CRUD (Create, Read, Update, Delete) de las APIs del sistema utilizando Postman y Newman.
+
+**Objetivo**: Asegurar que las rutas principales de la API funcionan correctamente bajo diversas solicitudes y que los reportes se generan automáticamente después de ejecutar las pruebas.
+
+**Herramientas**: 
+- **Postman** para configurar y ejecutar las solicitudes CRUD.
+- **Newman** para automatizar la ejecución de las pruebas y generar reportes.
+
+**Resultado esperado**: Todas las operaciones CRUD deben ejecutarse correctamente y los reportes deben reflejar el éxito de las solicitudes sin errores.
+
+**Resultado actual**: Todas las solicitudes (GET, POST, PUT, DELETE) se ejecutaron con éxito y los reportes fueron generados correctamente.
+
+**Evidencia**: Los archivos de colección y reporte han sido subidos a GitHub en la carpeta correspondiente.
+
 
 ## 4.3. Ejemplos de Casos de Prueba No Funcionales
 
@@ -102,6 +118,7 @@ Se utilizó la siguiente plantilla para todos los casos de prueba:
 - **Resultado Esperado**: El menú debe ser navegable mediante lector de pantalla.
 - **Etiquetas**: `#Accesibilidad`
 
+
 # 5. Etiquetas Utilizadas en los Casos de Prueba
 
 - **#Funcional**: Verifica las funcionalidades clave de la app.
@@ -111,5 +128,6 @@ Se utilizó la siguiente plantilla para todos los casos de prueba:
 - **#Compatibilidad**: Verifica la app en varios dispositivos.
 - **#Performance**: Evalúa el rendimiento.
 - **#Accesibilidad**: Verifica la accesibilidad para personas con discapacidades.
+
 
 ##  [Ver la plantilla completa del Test Cases](https://docs.google.com/spreadsheets/d/168XNVdiUR-PFUxo5NAjGr4-yzQADiHeM/edit?usp=sharing&ouid=114726925319630721546&rtpof=true&sd=true)
