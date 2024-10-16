@@ -22,9 +22,11 @@
 8. **Valentina Angeletti**  
    GitHub: [ValeAngeletti](https://github.com/ValeAngeletti) - Desarrollador
 
-9. ~~**Marcos Córdoba**~~ 
+9. **Valentina Balladares**
+   GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador
+
+10. ~~**Marcos Córdoba**~~ 
    ~~GitHub: [Markitohh](https://github.com/Markitohh) - Desarrollador~~
 
-10. ~~**Valentina Balladares**~~
-   ~~GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador~~
+
 
