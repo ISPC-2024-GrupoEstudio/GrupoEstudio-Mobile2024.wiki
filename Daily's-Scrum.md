@@ -75,3 +75,24 @@
 * José Emiliano Arce
 * Milena Nicole Gimenez
 
+# Daily del 14 de octubre de 2024
+
+**Resumen** Se resolvieron dudas sobre auth0. Se evaluaron los avances conseguidos hasta el momento para la conexión de Android con el backend django. Se acordó realizar una nueva Daily el dia miércoles 16/10.
+
+
+**Detalles**
+
+- **Fecha:** 14/10/24
+
+- **Integrantes: ** 
+* Florencia Castelucci
+* José Emiliano Arce
+* Florencia Noel Carrillo
+* Cristina Coradini
+* Taoufik Saidi
+* Javier Carranza
+* Valentina Angeletti
+* Milena Nicole Gimenez
+* Valentina Balladares
+
+
