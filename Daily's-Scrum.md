@@ -86,13 +86,32 @@
 
 - **Integrantes: ** 
 * Florencia Castelucci
-* José Emiliano Arce
 * Florencia Noel Carrillo
-* Cristina Coradini
 * Taoufik Saidi
 * Javier Carranza
 * Valentina Angeletti
 * Milena Nicole Gimenez
 * Valentina Balladares
+* Cristina Coradini
+
+
+# Daily del 16 de octubre de 2024
+
+**Resumen** Se resolvieron problemas en varios integrantes para lograr correr el backend Django. Se resolvieron dudas sobre el archivo requeriments.txt, al cual le faltaba agregar algunas dependencias, para poder correrlo correctamente. Se evaluaron las tareas resueltas hasta el momento, y las tareas por resolver, en un plazo desde ahora hasta el dia sabado.
+
+
+**Detalles**
+
+- **Fecha:** 16/10/24
+
+- **Integrantes: ** 
+* Florencia Castelucci
+* Florencia Noel Carrillo
+* Taoufik Saidi
+* Javier Carranza
+* Valentina Angeletti
+* Milena Nicole Gimenez
+* Valentina Balladares
+* Cristina Coradini
 
 
