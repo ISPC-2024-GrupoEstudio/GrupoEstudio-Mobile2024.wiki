@@ -367,74 +367,53 @@ las regulaciones y mejores prácticas.
 
 ***
 
-# Diseño de Autenticación con Auth0 para aplicación Pet Boutique
+# Diseño de Autenticación con JWT para aplicación Pet Boutique
 
-Auth0 es una plataforma de autenticación y autorización basada en la nube que
-proporciona características diseñadas para simplificar y fortalecer la seguridad de las
-aplicaciones. A continuación, se describe la fundamentación de su elección y cómo se
-llevará a cabo la implementación en el proyecto en desarrollo.
+JSON Web Token (JWT) es una tecnología abierta estándar (RFC 7519) que permite la transmisión de información entre dos partes de manera segura. A continuación, se fundamenta la elección de JWT y cómo se llevará a cabo su implementación en el proyecto en desarrollo.
 
 **1. Fundamentación de elección**
 
-* Seguridad Avanzada: Proporciona características de seguridad avanzadas como la
-autenticación multifactor (MFA), detección de anomalías y protección contra ataques
-de fuerza bruta. Estas características son esenciales para proteger los datos sensibles y
-garantizar que solo usuarios autorizados puedan acceder a la aplicación.
+* Seguridad Basada en Tokens: Con JWT, la autenticación se basa en tokens que contienen toda la información necesaria para validar al usuario, lo que permite evitar la necesidad de almacenar sesiones en el servidor.
 
-* Protección Contra Amenazas: Auth0 proporciona medidas avanzadas para
-proteger contra ataques comunes como fuerza bruta y phishing, mediante la
-detección de anomalías y bloqueos automáticos.
+* Autenticación sin Estado (Stateless): JWT permite autenticación sin estado, lo que significa que no es necesario mantener información del usuario en el servidor, facilitando la escalabilidad de la aplicación.
 
-* Facilidad de Implementación: La integración es rápida y sencilla por sus SDKs y
-documentación. Permite implementar la autenticación y autorización de manera
-eficiente, reduciendo tiempo y recursos.
+* Eficiencia y Rendimiento: Al ser compacto y ligero, JWT se puede enviar fácilmente en las cabeceras HTTP, lo que lo convierte en una solución eficiente para la autenticación en aplicaciones móviles y APIs.
 
 * Integración Simplificada: Auth0 facilita la integración con aplicaciones móviles y
 sistemas backend a través de una variedad de herramientas y soporte técnico,
 reduciendo el tiempo de implementación.
 
-* Gestión Centralizada: Ofrece una plataforma centralizada para la gestión de
-usuarios, simplificando la recuperación de contraseñas y el mantenimiento de
-sesiones.
+* Versatilidad: JWT se puede utilizar para la autenticación en varios sistemas, incluyendo backend y frontend, permitiendo manejar permisos y roles de usuario de manera flexible.
 
-* Escalabilidad y Mantenimiento: Es altamente escalable, puede crecer junto con la
-aplicación sin comprometer el rendimiento o la seguridad.
 
-* Conformidad y Protección de Datos: Cumple con diversas normativas de
-protección de datos, asegurando que la gestión de datos de los usuarios se realice de
-manera segura y conforme a las leyes vigentes.
+*Interoperabilidad: JWT es un estándar ampliamente soportado por múltiples plataformas y lenguajes de programación, facilitando su integración con Django (backend) y Android (frontend) de manera fluida.
+
+* Facilidad de Implementación: Configurar y gestionar la autenticación con JWT es relativamente simple, con una amplia documentación y soporte técnico disponible. También permite un control directo sobre la lógica de autenticación.
+
+* Menor Dependencia Externa: A diferencia de servicios como Auth0, con JWT no es necesario depender de servicios externos, lo que otorga mayor control y flexibilidad en el manejo de la autenticación.
 
 **2. Implementación**
 
-_2.1. Configuración en Auth0_
+_2.1. Configuración del Backend (Django y MySQL)_
 
-* Registro de la Aplicación: registraremos nuestra aplicación en el panel de
-Auth0, configurando parámetros como el dominio, el cliente ID y el cliente
-secreto.
+* Generación de Tokens: Configuraremos el backend en Django utilizando bibliotecas como django-rest-framework-simplejwt para generar tokens JWT cuando los usuarios inicien sesión.
 
-* Configuración de Autenticación: definiremos los flujos de autenticación
-necesarios, como el inicio de sesión social y el registro de usuarios.
+* Almacenamiento Seguro: El servidor generará un JWT para los usuarios autenticados, firmándolo con una clave secreta que estará protegida en el backend.
 
-* Definición de Reglas: configuraremos reglas y permisos según las
-necesidades de la aplicación, asignando roles específicos para acceder a ciertas
-partes de la aplicación.
+* Validación de Tokens: El backend verificará el JWT recibido en cada solicitud del cliente para validar la identidad del usuario antes de conceder acceso a los recursos protegidos.
+
+* Manejo de Roles y Permisos: Los roles de usuario y los permisos se incluirán en el payload del JWT, permitiendo controlar el acceso a diferentes partes de la aplicación según los privilegios del usuario.
 
 _2.2. Integración en la Aplicación Móvil_
 
-* SDK de Auth0: Utilizaremos el SDK de Auth0 para Android para
-implementar el flujo de autenticación en la aplicación.
+* Autenticación en Android: Utilizaremos Retrofit para enviar las credenciales del usuario al backend y recibir el JWT en respuesta, almacenándolo de manera segura en el dispositivo (usando SharedPreferences o una solución más segura como EncryptedSharedPreferences).
 
-* Login y Registro: Implementaremos pantallas y procesos de inicio
-de sesión y registro que se comunicarán con Auth0.
+* Autorización en API Requests: El JWT se incluirá en las cabeceras HTTP de cada solicitud a las APIs protegidas del backend, permitiendo el acceso solo a usuarios autenticados.
 
-* Token Management: Manejar los tokens JWT proporcionados por
-Auth0 para autenticar las solicitudes en la aplicación.
+* Manejo de Sesiones: Aunque JWT es sin estado, implementaremos un mecanismo de refresco de tokens en el backend para que los usuarios puedan mantener sesiones activas sin necesidad de volver a iniciar sesión frecuentemente.
 
-_2.3. Configuración del Backend (Django y MySQL)_
+_2.3. Protección de Endpoints en Django_
 
-* Validación de Tokens: Configuraremos nuestro backend en Django para
-validar los tokens JWT proporcionados por Auth0 en cada solicitud, utilizando
-bibliotecas como django-rest-framework-jwt.
+* Autenticación de Usuarios: Protegemos los endpoints críticos de la API utilizando decoradores como @permission_classes([IsAuthenticated]) para asegurar que solo usuarios autenticados puedan acceder a los recursos.
 
-* Protección de Endpoints: Aseguraremos que los endpoints de la API estén
-protegidos y solo accesibles para usuarios autenticados y autorizados.
+* Renovación de Tokens: Implementamos la funcionalidad de refresh tokens, permitiendo que los usuarios obtengan un nuevo token sin necesidad de autenticarse nuevamente, siempre que su sesión no haya expirado.
