@@ -152,12 +152,10 @@ mantenimiento. Es ideal para gestionar sesiones seguras en aplicaciones que requ
 autenticación descentralizada.
 Vulnerabilidades/Prevención: Control sobre el manejo de tokens y sesiones.
 
-_5.3. Elección Recomendada: Auth0_
+_5.3. Elección Recomendada: JWT_
 
-Razones: Seguridad avanzada, facilidad de implementación y características adicionales
-como autenticación multifactor y manejo de roles.
-Vulnerabilidades/Prevención: Mejora de la seguridad general y simplificación del manejo
-de autenticación.
+Razones: JWT ofrece mayor control y personalización en la gestión de la autenticación y las sesiones, sin depender de un proveedor externo. Es ideal para proyectos que requieren flexibilidad, independencia y una integración más profunda con el backend.
+Vulnerabilidades/Prevención: Al implementar JWT, se deben gestionar adecuadamente los tokens y asegurarse de aplicar mecanismos de protección como la expiración y renovación de tokens para evitar problemas de seguridad.
 
 _5.4. Recomendaciones para Implementación_
 
