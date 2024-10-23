@@ -112,5 +112,5 @@ JUnit es un framework de pruebas para Java que organiza y ejecuta casos de prueb
 # 8. Enlace a los Casos de Prueba  
 Puedes consultar los casos de prueba completos aquí:  
 # [Ver la plantilla completa de Test Cases](https://docs.google.com/spreadsheets/d/168XNVdiUR-PFUxo5NAjGr4-yzQADiHeM/edit?gid=2024596366#gid=2024596366).
-# [Ver los Test automatizados usando Appium y la estructura de JUnit ](https://drive.google.com/file/d/1SuGuCMGMQGhyrXyUZ1ksnKBVQ4BKlqJK/view?usp=sharing)
+# [Ver los Tests automatizados usando Appium y la estructura de JUnit ](https://drive.google.com/file/d/1SuGuCMGMQGhyrXyUZ1ksnKBVQ4BKlqJK/view?usp=sharing)
 
