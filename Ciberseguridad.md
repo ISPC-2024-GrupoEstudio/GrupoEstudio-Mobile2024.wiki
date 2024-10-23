@@ -135,7 +135,7 @@ Vulnerabilidades/Prevención: Controles ineficaces. Las evaluaciones periódicas
 que las medidas de seguridad se mantengan actualizadas y efectivas frente a nuevas
 amenazas.
 
-**5. Autenticación: Comparativa entre Auth0 y JWT**
+**5. Autenticación: Comparativa entre Auth0 o JWT**
 
 _5.1. Implementación de Auth0_
 
