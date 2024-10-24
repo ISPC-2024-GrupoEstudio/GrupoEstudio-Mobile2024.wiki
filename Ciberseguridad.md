@@ -271,10 +271,10 @@ aplicación PetBoutique, así como a los sistemas y datos asociados a la misma.
 * Autenticación Multifactor (MFA): Se implementará MFA para acceder a la
 aplicación y al backend, utilizando una combinación de contraseñas y métodos de
 autenticación adicionales como SMS o aplicaciones de autenticación.
-Riesgo asociado: Accesos no autorizados y compromisos de cuentas.
-Frecuencia de revisión: Revisar cada seis meses la efectividad de la autenticación multifactor y la seguridad de las contraseñas.
-Responsable: Equipo de desarrollo y equipo de ciberseguridad.
-Medidas de mitigación: Implementar auditorías de inicio de sesión y asegurar que el proceso de recuperación de cuentas sea seguro.
+ - Riesgo asociado: Accesos no autorizados y compromisos de cuentas.
+ - Frecuencia de revisión: Revisar cada seis meses la efectividad de la autenticación multifactor y la seguridad de las contraseñas.
+ - Responsable: Equipo de desarrollo y equipo de ciberseguridad.
+ - Medidas de mitigación: Implementar auditorías de inicio de sesión y asegurar que el proceso de recuperación de cuentas sea seguro.
 
 * Contraseñas: Las contraseñas deben tener un mínimo de 8 caracteres, un máximo
 de 20 caracteres e incluir una combinación de letras mayúsculas, minúsculas,
