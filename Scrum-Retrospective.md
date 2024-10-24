@@ -44,3 +44,41 @@ Participantes:
 - Coradini Cristina - Rol: Desarrolladora.
 - Gimenez Milena Nicole - Rol: Desarrolladora.
 - Taoufik Saidi - Rol: Desarrollador.
+
+
+# Retrospectiva de SPRINT 2
+
+Realizamos la retrospectiva con todos los miembros del equipo, donde cada uno tuvo la oportunidad de compartir sus experiencias y puntos de vista sobre el sprint.
+
+### ¿Qué salió bien? ¿Qué debemos seguir haciendo? ¿Qué debemos celebrar? ¿Dónde avanzamos?
+- Pudimos desarrollar la mayoría de las tareas de forma positiva.
+- A pesar de contar con poco material, logramos implementar las funcionalidades deseadas.
+- Adquirimos los conocimientos necesarios para llevar a cabo las tareas.
+- Algunos compañeros estuvieron muy atentos y dispuestos a ayudar en todo momento.
+
+### ¿Qué salió mal? ¿Dónde tuvimos problemas? ¿Qué fue frustrante para nosotros o para los demás? ¿Qué nos detuvo?
+- En varias ocasiones, algunos no descargaron la última versión de la rama `developer`, lo que creó problemas de compatibilidad en el código.
+- Sigue habiendo falta de compromiso de algunos compañeros respecto a las entregas de las tareas a tiempo.
+- En algunos casos, quedaron tareas pendientes hasta las últimas horas por falta de compromiso.
+- Algunos compañeros no se enfocaron en el proyecto ni le dieron la importancia adecuada, lo que llevó a problemas de código y desorganización, atrasando el proyecto en general.
+- Se realizó escritura de código que no fue ejecutado, lo que provocó errores.
+- Algunos compañeros no son comunicativos durante las reuniones, lo que ocasiona problemas posteriormente.
+
+### ¿Cómo debemos actuar? ¿Qué crees que deberíamos hacer a continuación? ¿Qué cosas específicas deberíamos cambiar? ¿Qué debería extenderse más allá de esta reunión?
+- Escuchar las sugerencias de los compañeros para mejorar la comunicación.
+- Comprometerse a entregar las tareas a tiempo.
+- Prestar más atención al proyecto; si no se puede por algún motivo específico, avisar al grupo para tenerlo en cuenta y poder avanzar de la mejor forma. La comunicación es clave.
+- Asegurarse de que todos lean los mensajes del grupo para estar al tanto de los avances y problemas.
+
+### ¿Qué ideas tienes? ¿Qué ideas tienes para trabajar juntos en el futuro? ¿Dónde ves oportunidades para mejorar? ¿Qué tiene potencial sin explotar?
+- Si todos nos comprometemos a trabajar intensamente para terminar a tiempo, estaríamos más tranquilos al momento de la entrega.
+- Mayor compromiso por parte de todos para realizar las tareas.
+- Si algunos no se comprometen, sería necesario ser más estrictos con los tiempos de entrega de las actividades asignadas a cada uno.
+
+Participantes:
+- Angeletti Valentina - Rol: Desarrolladora.
+- Carrillo Florencia Noel - Rol: Desarrolladora.
+- Castelucci Florencia - Rol: Scrum Master y Desarrolladora.
+- Coradini Cristina - Rol: Desarrolladora.
+- Gimenez Milena Nicole - Rol: Desarrolladora.
+- Taoufik Saidi - Rol: Desarrollador.
