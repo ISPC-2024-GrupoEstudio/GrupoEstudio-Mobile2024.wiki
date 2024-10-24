@@ -513,3 +513,120 @@ _2.3. Protección de Endpoints en Django_
 * Autenticación de Usuarios: Protegemos los endpoints críticos de la API utilizando decoradores como @permission_classes([IsAuthenticated]) para asegurar que solo usuarios autenticados puedan acceder a los recursos.
 
 * Renovación de Tokens: Implementamos la funcionalidad de refresh tokens, permitiendo que los usuarios obtengan un nuevo token sin necesidad de autenticarse nuevamente, siempre que su sesión no haya expirado.
+
+***
+# Relación entre Historias de Usuario y Políticas de Seguridad en el Proyecto
+
+Este documento detalla la interrelación entre las historias de usuario del proyecto y las políticas de seguridad que se deben implementar. Además, identifica las políticas de seguridad que, aunque no sean solicitadas explícitamente por los usuarios, deben ser integradas como buenas prácticas profesionales de ciberseguridad.
+
+## Historias de Usuario y Requerimientos de Seguridad
+
+### 1. ID: #US01 Landing Page
+**Rol:** Usuario.  
+**Características:** Página de bienvenida visualmente atractiva y con fácil acceso a las funcionalidades principales.  
+**Requerimiento de Seguridad:**  
+- **Protección de datos del usuario al iniciar la aplicación:** Implementar medidas de seguridad que eviten la inyección de scripts maliciosos en la Landing Page.
+- **Control de acceso:** La Landing Page debe permitir acceso público, pero si contiene algún elemento protegido, debe estar bajo autenticación.
+
+**Política de Seguridad Relevante:**
+- **Protección contra XSS (Cross-Site Scripting):** Filtrado y validación de entradas del usuario para prevenir ataques XSS.
+
+---
+
+### 2. ID: #US02 Galería de Productos
+**Rol:** Usuario de Aplicación Móvil.  
+**Características:** Visualización de productos con detalles como imágenes, precios, y opción de añadir al carrito.  
+**Requerimiento de Seguridad:**  
+- **Transmisión segura de datos:** Los datos de la galería, incluyendo imágenes y precios, deben ser transferidos utilizando HTTPS para garantizar su integridad y evitar ataques de intermediarios.
+
+**Política de Seguridad Relevante:**
+- **Cifrado de comunicaciones (SSL/TLS):** Todo tráfico entre el cliente y el servidor debe estar cifrado con HTTPS.
+
+---
+
+### 3. ID: #US03 Carrito de Compras
+**Rol:** Usuario de Aplicación Móvil.  
+**Características:** Carrito de compras funcional, persistente, y sincronizado entre dispositivos.  
+**Requerimiento de Seguridad:**  
+- **Protección del carrito:** La información del carrito debe estar protegida y sincronizada únicamente para usuarios autenticados.
+- **Control de autenticación:** No permitir que usuarios no autenticados gestionen el carrito.
+
+**Política de Seguridad Relevante:**
+- **Control de sesión y autenticación:** Uso de tokens de sesión o JWT (JSON Web Tokens) para autenticar usuarios y garantizar la seguridad en la sincronización del carrito.
+
+---
+
+### 4. ID: #US04 Contacto
+**Rol:** Usuario de Aplicación Móvil.  
+**Características:** Formulario de contacto para enviar mensajes a la tienda.  
+**Requerimiento de Seguridad:**  
+- **Protección de los datos personales:** Los datos enviados en el formulario de contacto (nombre, teléfono, email) deben ser cifrados y almacenados de forma segura.
+- **Validación de datos de entrada:** Prevenir la inyección de código malicioso a través de los campos del formulario.
+
+**Política de Seguridad Relevante:**
+- **Cifrado de datos (en tránsito y en reposo):** Los datos del formulario deben estar protegidos con cifrado, tanto al ser enviados (HTTPS) como al ser almacenados.
+- **Validación de entrada:** Filtrar y validar las entradas para evitar ataques de inyección.
+
+---
+
+### 5. ID: #US05 Registro
+**Rol:** Usuario.  
+**Características:** Registro de nuevos usuarios en la aplicación.  
+**Requerimiento de Seguridad:**  
+- **Cifrado de contraseñas:** Las contraseñas deben ser cifradas antes de almacenarse en la base de datos.
+- **Validación y verificación de email:** Asegurarse de que los usuarios ingresan correos válidos y no utilizados previamente.
+
+**Política de Seguridad Relevante:**
+- **Almacenamiento seguro de contraseñas:** Las contraseñas deben ser almacenadas utilizando técnicas de hashing seguras como bcrypt o Argon2.
+- **Verificación de email:** Implementar un proceso de verificación de email como medida adicional de seguridad.
+
+---
+
+### 6. ID: #US06 Login
+**Rol:** Usuario de Aplicación Móvil.  
+**Características:** Autenticación de usuarios registrados.  
+**Requerimiento de Seguridad:**  
+- **Protección de las credenciales:** Las credenciales de acceso (nombre de usuario y contraseña) deben estar protegidas y transmitidas de manera segura.
+- **Prevención de ataques de fuerza bruta:** Implementar mecanismos de bloqueo temporal tras múltiples intentos fallidos de inicio de sesión.
+
+**Política de Seguridad Relevante:**
+- **Autenticación segura con tokens JWT:** Implementar autenticación basada en JWT para proteger el acceso a las funcionalidades de la aplicación.
+- **Protección contra ataques de fuerza bruta:** Limitar intentos de inicio de sesión y enviar notificaciones ante intentos sospechosos.
+
+---
+
+### 7. ID: #US07 Perfil de Usuario
+**Rol:** Usuario.  
+**Características:** Edición y visualización de datos personales en el perfil.  
+**Requerimiento de Seguridad:**  
+- **Protección de los datos personales:** Los datos almacenados en el perfil deben estar protegidos contra accesos no autorizados.
+- **Autorización basada en roles:** Solo el usuario propietario del perfil debe poder editar o visualizar sus datos.
+
+**Política de Seguridad Relevante:**
+- **Cifrado de datos personales:** Los datos personales deben ser cifrados y accesibles solo para el usuario autenticado.
+- **Control de acceso basado en roles:** Garantizar que solo el usuario autenticado pueda acceder a su información personal.
+
+---
+
+### 8. ID: #US08 Menú de Navegación
+**Rol:** Usuario.  
+**Características:** Navegación accesible a través de la aplicación.  
+**Requerimiento de Seguridad:**  
+- **Autorización de acceso:** Algunas opciones del menú deben estar accesibles solo para usuarios autenticados (ej., Perfil, Carrito).
+- **Deshabilitación de opciones:** Opción de registro no disponible para usuarios autenticados.
+
+**Política de Seguridad Relevante:**
+- **Autorización dinámica:** Controlar el acceso a las diferentes opciones del menú según el estado de autenticación del usuario.
+
+---
+
+### 9. ID: #US06 Implementación de Seguridad JWT
+**Rol:** Desarrollador Backend y Usuario de la Aplicación Móvil.  
+**Características:** Gestión de la autenticación y autorización mediante tokens JWT.  
+**Requerimiento de Seguridad:**  
+- **Uso de JWT para autenticación:** El sistema debe emitir un token JWT después de un inicio de sesión exitoso y debe gestionar su caducidad, renovación y revocación.
+- **Protección de recursos sensibles:** Solo los usuarios autenticados deben poder acceder a los recursos protegidos de la aplicación.
+
+**Política de Seguridad Relevante:**
+- **Autenticación segura con JWT:** Implementar control de acceso basado en tokens JWT para proteger los recursos sensibles.
+- **Revocación de tokens:** Implementar revocación de tokens en caso de cierre de sesión o detección de un token comprometido
