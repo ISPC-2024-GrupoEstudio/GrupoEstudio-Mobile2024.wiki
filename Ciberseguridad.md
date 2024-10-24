@@ -271,10 +271,14 @@ aplicación PetBoutique, así como a los sistemas y datos asociados a la misma.
 * Autenticación Multifactor (MFA): Se implementará MFA para acceder a la
 aplicación y al backend, utilizando una combinación de contraseñas y métodos de
 autenticación adicionales como SMS o aplicaciones de autenticación.
- - Riesgo asociado: Accesos no autorizados y compromisos de cuentas.
- - Frecuencia de revisión: Revisar cada seis meses la efectividad de la autenticación multifactor y la seguridad de las contraseñas.
- - Responsable: Equipo de desarrollo y equipo de ciberseguridad.
- - Medidas de mitigación: Implementar auditorías de inicio de sesión y asegurar que el proceso de recuperación de cuentas sea seguro.
+
+  Riesgo asociado: Accesos no autorizados y compromisos de cuentas.
+
+ Frecuencia de revisión: Revisar cada seis meses la efectividad de la autenticación multifactor y la seguridad de las contraseñas.
+
+ Responsable: Equipo de desarrollo y equipo de ciberseguridad.
+
+ Medidas de mitigación: Implementar auditorías de inicio de sesión y asegurar que el proceso de recuperación de cuentas sea seguro.com
 
 * Contraseñas: Las contraseñas deben tener un mínimo de 8 caracteres, un máximo
 de 20 caracteres e incluir una combinación de letras mayúsculas, minúsculas,
@@ -284,9 +288,13 @@ no se permitirá el uso de contraseñas anteriores.
 * Gestión de Sesiones: Las sesiones deben expirar automáticamente tras 15 minutos
 de inactividad y los tokens de sesión deben ser gestionados de manera segura para
 evitar secuestros de sesión.
+
 Riesgo asociado: Secuestro de sesiones por tokens expuestos o caducados.
+
 Frecuencia de revisión: Revisar trimestralmente la seguridad de los tokens de sesión.
+
 Responsable: Equipo de desarrollo.
+
 Medidas de mitigación: Establecer límites para la duración de las sesiones, implementar la invalidación automática de tokens caducados.
 
 **5. Encriptación de Datos**
@@ -298,8 +306,11 @@ integridad de los datos transmitidos.
 deben ser encriptados utilizando algoritmos robustos como AES-256.
 
 Riesgo asociado: Robo de datos sensibles durante la transmisión o almacenamiento.
+
 Frecuencia de revisión: Semestralmente para revisar las políticas de encriptación, asegurar que el cifrado esté al día con las mejores prácticas.
+
 Responsable: Administradores de la base de datos y el equipo de infraestructura.
+
 Medidas de mitigación: Revisión continua del uso de SSL/TLS para comunicaciones y la actualización de algoritmos de cifrado.
 
 **6. Seguridad en la API**
@@ -311,8 +322,11 @@ usuario para prevenir inyecciones y otros ataques.
 APIs, y se implementarán controles para evitar accesos no autorizados.
 
 Riesgo asociado: Accesos no autorizados o exposición de datos mediante vulnerabilidades en la API.
+
 Frecuencia de revisión: Trimestralmente, y realizar pruebas de penetración anualmente.
+
 Responsable: Equipo de backend y seguridad.
+
 Medidas de mitigación: Validación estricta de entradas de usuario y uso de tokens JWT actualizados.
 
 **7. Protección Contra Malware y Código Malicioso**
@@ -325,8 +339,11 @@ mantenerse actualizadas a sus versiones más recientes, aplicando parches de
 seguridad recomendados.
 
 Riesgo asociado: Inyección de código malicioso o dependencias vulnerables.
+
 Frecuencia de revisión: Continuo, con revisiones semanales automatizadas de dependencias y bibliotecas.
+
 Responsable: Desarrolladores y equipo de seguridad.
+
 Medidas de mitigación: Implementar herramientas de análisis estático y dinámico de código.
 
 8. Control de Acceso Físico
@@ -337,8 +354,11 @@ protegidos mediante contraseñas seguras y acceso restringido a áreas críticas
 restringido a personal autorizado únicamente.
 
 Riesgo asociado: Acceso no autorizado a dispositivos críticos.
+
 Frecuencia de revisión: Anualmente.
+
 Responsable: Equipo de infraestructura.
+
 Medidas de mitigación: Asegurar que solo personal autorizado tenga acceso a sistemas críticos y dispositivos protegidos.
 
 **9. Pruebas de Seguridad y Respuesta a Incidentes**
@@ -351,8 +371,11 @@ detección, respuesta y mitigación de incidentes de seguridad, con procedimient
 claros para manejar y reportar incidentes.
 
 Riesgo asociado: Vulnerabilidades no descubiertas o retraso en la respuesta a incidentes.
+
 Frecuencia de revisión: Pruebas de penetración semestrales, y revisión anual del plan de respuesta a incidentes.
+
 Responsable: Equipo de ciberseguridad.
+
 Medidas de mitigación: Documentar todos los incidentes de seguridad y mejorar continuamente los protocolos de respuesta.
 
 **10. Protección Contra Vulnerabilidades Conocidas**
@@ -365,8 +388,11 @@ de manera segura desde el inicio, revisando y ajustando configuraciones
 periódicamente.
 
 Riesgo asociado: Explotación de vulnerabilidades no corregidas.
+
 Frecuencia de revisión: Revisar las configuraciones cada seis meses y aplicar parches en cuanto estén disponibles.
+
 Responsable: Equipo de desarrollo y equipo de operaciones.
+
 Medidas de mitigación: Implementar un proceso de gestión de parches eficiente y revisar las configuraciones regularmente
 
 **11. Respaldo y Recuperación**
@@ -379,8 +405,11 @@ críticos, almacenándolas en un entorno seguro y accesible solo por personal
 autorizado.
 
 Riesgo asociado: Pérdida de datos críticos o inactividad prolongada tras un desastre.
+
 Frecuencia de revisión: Anualmente, con pruebas de recuperación semestrales.
+
 Responsable: Administradores de la base de datos y equipo de infraestructura.
+
 Medidas de mitigación: Mantener copias de seguridad en ubicaciones seguras y pruebas regulares del plan de recuperación.
 
 **12. Integración de Seguridad en el Proceso de Desarrollo Ágil**
@@ -390,8 +419,11 @@ iteración del desarrollo ágil, realizando revisiones y pruebas de seguridad
 continuas durante todo el ciclo de vida del desarrollo.
 
 Riesgo asociado: Introducción de vulnerabilidades durante el desarrollo rápido.
+
 Frecuencia de revisión: Revisiones de seguridad en cada iteración del sprint.
+
 Responsable: Equipo de desarrollo y equipo de seguridad.
+
 Medidas de mitigación: Realizar pruebas de seguridad en cada ciclo de desarrollo.
 
 **13. Protección de Derechos del Usuario**
@@ -404,8 +436,11 @@ revertir acciones significativas realizadas en la aplicación, como la eliminaci
 una cuenta, durante un período de tiempo razonable.
 
 Riesgo asociado: Cumplimiento deficiente con regulaciones de protección de datos.
+
 Frecuencia de revisión: Revisar anualmente para asegurar el cumplimiento normativo.
+
 Responsable: Equipo legal y de privacidad.
+
 Medidas de mitigación: Implementar procesos claros para la eliminación de datos y acciones de cancelación.
 
 **14. Cumplimiento Legal y Normativo**
@@ -418,8 +453,11 @@ periódicamente para asegurar su adecuación y cumplimiento con los cambios en
 las regulaciones y mejores prácticas.
 
 Riesgo asociado: Sanciones por incumplimiento de regulaciones.
+
 Frecuencia de revisión: Revisión anual o cuando haya actualizaciones significativas en las leyes.
+
 Responsable: Equipo legal.
+
 Medidas de mitigación: Mantener al día los cambios normativos y adaptar las políticas en consecuencia.
 
 
