@@ -630,3 +630,9 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 **Política de Seguridad Relevante:**
 - **Autenticación segura con JWT:** Implementar control de acceso basado en tokens JWT para proteger los recursos sensibles.
 - **Revocación de tokens:** Implementar revocación de tokens en caso de cierre de sesión o detección de un token comprometido
+
+ ***
+
+# VIDEO  fundamentación y desarrollo de la autenticación
+
+https://drive.google.com/drive/folders/1ZZz7ZCcD-PQTEVvvuXCKAngi-UngfEer
