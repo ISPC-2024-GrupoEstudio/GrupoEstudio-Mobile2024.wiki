@@ -12,6 +12,7 @@ El principal propósito de este proyecto es demostrar la capacidad de diseñar, 
 ### Estructura de la Wiki
 En esta wiki se dispone documentación exhaustiva del proyecto, organizada de la siguiente manera:
 ### [Ciberseguridad ](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Ciberseguridad)
+### [Politicas de seguridad implementadas en la App](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Pol%C3%ADticas-de-Seguridad-implementadas-en-el--%E2%80%90-Proyecto-PetBoutique)
 ### [Reuniones Daily Scrum](https://github.com/ISPC-2024-GrupoEstudio/GrupoEstudio-Mobile2024/wiki/Daily's-Scrum)
 
 ### [Planilla Excel de Historias de Usuario](https://docs.google.com/spreadsheets/d/1lzYOixb9s8-9JMqcUpK_f9RSVz8hJDr9/edit?usp=sharing&ouid=116996129219899630188&rtpof=true&sd=true)
