@@ -249,22 +249,22 @@ lugar de al final del ciclo de desarrollo.
 
 **1. Introducción**
 
-La presente Política de Seguridad establece los principios y directrices para la protección
-de la información y los activos de la aplicación PetBoutique. Su propósito es garantizar la
-integridad, confidencialidad y disponibilidad de los datos, cumpliendo con las mejores
-prácticas de seguridad y regulaciones aplicables.
+La aplicación PetBoutique maneja datos sensibles de usuarios y productos, requiriendo una política de seguridad robusta.
+Se desarrolla esta política para establecer las bases de la protección de información y activos de la aplicación.
+Se garantiza la integridad, confidencialidad y disponibilidad de los datos, cumpliendo con prácticas de seguridad y regulaciones vigentes.
 
 **2. Alcance**
 
-Esta política se aplica a todos los empleados, contratistas, proveedores y usuarios de la
+Esta política se aplica a todos los empleados, contratistas, proveedores y usuarios que interactúan con la
 aplicación PetBoutique, así como a los sistemas y datos asociados a la misma.
+Se aplican las directrices de esta política de seguridad a todos los actores y activos involucrados y se asegura que todos cumplan con las medidas de seguridad al interactuar con la aplicación y sus datos.
 
 
 **3. Objetivos de Seguridad**
 
-* Confidencialidad: Proteger la información para que solo las personas autorizadas tengan acceso a ella.
-* Integridad: Asegurar que la información no sea alterada sin autorización.
-* Disponibilidad: Garantizar que la información y los sistemas estén disponibles para los usuarios autorizados cuando se necesiten.
+- La información manejada por PetBoutique es crítica y debe protegerse de accesos no autorizados, manipulaciones y falta de disponibilidad.
+- Se definen objetivos de seguridad específicos: confidencialidad, integridad y disponibilidad.
+- La información queda protegida de manera que solo el personal autorizado tenga acceso (confidencialidad), los datos no se modifiquen sin autorización (integridad) y estén disponibles cuando se necesiten (disponibilidad).
 
 **4. Autenticación y Control de Acceso**
 
