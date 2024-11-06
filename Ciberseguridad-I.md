@@ -460,6 +460,17 @@ Responsable: Equipo legal.
 
 Medidas de mitigación: Mantener al día los cambios normativos y adaptar las políticas en consecuencia.
 
+**15. Autorización Dinámica**
+
+* Control de Acceso en Funcionalidades de Menú: El sistema controlará dinámicamente el acceso a las distintas opciones del menú según el estado de autenticación del usuario. Los usuarios autenticados tendrán acceso a funciones y datos específicos según sus permisos, mientras que los usuarios no autenticados verán opciones limitadas. Esto ayuda a proteger funciones y datos sensibles de accesos no autorizados.
+
+Riesgo asociado:  Exposición de funcionalidades sensibles o confidenciales a usuarios no autenticados.
+
+Frecuencia de revisión: Trimestralmente, revisando y ajustando las políticas de autorización del menú para garantizar que solo los usuarios autorizados tengan acceso a las opciones adecuadas.
+
+Responsable: Equipo de desarrollo y ciberseguridad.
+
+Medidas de mitigación: : Configurar reglas de visibilidad del menú en función del estado de autenticación y rol del usuario, y auditar periódicamente los accesos a las distintas opciones del menú.
 
 ***
 
