@@ -532,22 +532,9 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 ## Historias de Usuario y Requerimientos de Seguridad
 
-### 1. ID: #US01 Landing Page
-**Rol:** Usuario.  
-**Características:** Página de bienvenida visualmente atractiva y con fácil acceso a las funcionalidades principales.  
-**Requerimiento de Seguridad:**  
-- **Protección de datos del usuario al iniciar la aplicación:** Implementar medidas de seguridad que eviten la inyección de scripts maliciosos en la Landing Page.
-- **Control de acceso:** La Landing Page debe permitir acceso público, pero si contiene algún elemento protegido, debe estar bajo autenticación.
-
-**Política de Seguridad Relevante:**
-- **Protección contra XSS (Cross-Site Scripting):** Filtrado y validación de entradas del usuario para prevenir ataques XSS.
-- Objetivo Medible: Todas las entradas de texto deben ser sanitizadas y almacenadas de manera segura.
-- Responsable: Equipo de Desarrollo.
-- Frecuencia de Revisión: Mensual.
-
 ---
 
-### 2. ID: #US02 Galería de Productos
+### ID: #US02 Galería de Productos
 **Rol:** Usuario de Aplicación Móvil.  
 **Características:** Visualización de productos con detalles como imágenes, precios, y opción de añadir al carrito.  
 **Requerimiento de Seguridad:**  
@@ -564,7 +551,7 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 ---
 
-### 3. ID: #US03 Carrito de Compras
+### ID: #US03 Carrito de Compras
 **Rol:** Usuario de Aplicación Móvil.  
 **Características:** Carrito de compras funcional, persistente, y sincronizado entre dispositivos.  
 **Requerimiento de Seguridad:**  
@@ -582,7 +569,7 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 ---
 
-### 4. ID: #US04 Contacto
+### ID: #US04 Contacto
 **Rol:** Usuario de Aplicación Móvil.  
 **Características:** Formulario de contacto para enviar mensajes a la tienda.  
 **Requerimiento de Seguridad:**  
@@ -599,7 +586,7 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 - Frecuencia de Revisión: Revisión semestral de políticas de cifrado.
 ---
 
-### 5. ID: #US05 Registro
+### ID: #US05 Registro
 **Rol:** Usuario.  
 **Características:** Registro de nuevos usuarios en la aplicación.  
 **Requerimiento de Seguridad:**  
@@ -617,7 +604,7 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 -Frecuencia de Revisión: Revisión anual del sistema de almacenamiento seguro de contraseñas 
 ---
 
-### 6. ID: #US06 Login
+### ID: #US06 Login
 **Rol:** Usuario de Aplicación Móvil.  
 **Características:** Autenticación de usuarios registrados.  
 **Requerimiento de Seguridad:**  
@@ -636,7 +623,7 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 ---
 
-### 7. ID: #US07 Perfil de Usuario
+### ID: #US07 Perfil de Usuario
 **Rol:** Usuario.  
 **Características:** Edición y visualización de datos personales en el perfil.  
 **Requerimiento de Seguridad:**  
@@ -655,7 +642,7 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 ---
 
-### 8. ID: #US08 Menú de Navegación
+### ID: #US08 Menú de Navegación
 **Rol:** Usuario.  
 **Características:** Navegación accesible a través de la aplicación.  
 **Requerimiento de Seguridad:**  
@@ -673,7 +660,7 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 ---
 
-### 9. ID: #US06 Implementación de Seguridad JWT
+### ID: #US06 Implementación de Seguridad JWT
 **Rol:** Desarrollador Backend y Usuario de la Aplicación Móvil.  
 **Características:** Gestión de la autenticación y autorización mediante tokens JWT.  
 **Requerimiento de Seguridad:**  
