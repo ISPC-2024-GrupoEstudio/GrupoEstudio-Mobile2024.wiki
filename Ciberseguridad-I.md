@@ -601,7 +601,8 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 - Responsable: Equipo de Seguridad y Backend.
 
--Frecuencia de Revisión: Revisión anual del sistema de almacenamiento seguro de contraseñas 
+- Frecuencia de Revisión: Revisión anual del sistema de almacenamiento seguro de contraseñas 
+
 ---
 
 ### ID: #US06 Login
