@@ -206,3 +206,125 @@ Fecha de Cierre: 02/11/24
 Cerrado por: Milena Gimenez
 
 ***
+# Informe de Resolución de Bug 004
+
+ID del Bug: BUG-TC034 + TC028-004
+Título: La política de reintento de contraseñas no está implementada
+Estado: Cerrado
+Fecha de Resolución: 31/10/2024
+Resuelto por: Florencia Castelucci
+
+
+
+
+Descripción del Problema:
+La aplicación no contaba con una política de reintento de contraseñas, permitiendo intentos ilimitados de ingreso de contraseñas incorrectas sin aplicar bloqueos temporales ni desafíos adicionales (como un captcha). Esta falta de control comprometía la seguridad de la aplicación, ya que abría la posibilidad a ataques de fuerza bruta.
+
+Causa Raíz:
+Se identificó que en la fase de desarrollo inicial no se implementó una lógica de restricción de intentos fallidos de inicio de sesión. Esto permitía que los usuarios realizaran intentos ilimitados sin restricciones.
+
+Acciones Tomadas:
+Implementación de Política de Reintento de Contraseñas:
+Se desarrolló una política que limita los intentos de contraseña fallidos a cinco.
+Tras el quinto intento fallido, el sistema desactiva el botón de "Login" por un período de cinco minutos.
+Se añadió un contador visual que informa al usuario del tiempo de espera restante, de 5:00 a 00:00, hasta que el botón se habilite nuevamente.
+Contador de Intentos Fallidos:
+Se implementó un contador que incrementa de 1 a 5 con cada intento fallido de inicio de sesión.
+Este contador se reinicia automáticamente tras el período de espera de cinco minutos o al ingresar correctamente la contraseña.
+Pruebas Manuales y de Temporización:
+Se realizaron pruebas manuales para verificar que el contador incrementa correctamente con cada intento fallido.
+Se validó que el bloqueo del botón de "Login" se active tras el quinto intento fallido y que el temporizador regresivo funcione de manera adecuada.
+Se probaron diferentes dispositivos para asegurar la consistencia del temporizador y el correcto funcionamiento de la política de reintentos.
+
+
+
+
+Evidencia:
+Se adjuntan capturas de pantalla que muestran:
+
+El contador de intentos fallidos en acción.
+
+![Image](https://github.com/user-attachments/assets/15a2e43f-9405-47f1-9812-e7c4316d0b0d)
+
+La pantalla de inicio de sesión con el temporizador de 5 minutos visible tras el quinto intento fallido.
+
+![Image](https://github.com/user-attachments/assets/02e4e187-eeae-4a4e-8da2-7614c2bf41e6)
+
+
+
+Entorno de Prueba:
+Versión de la App: v1.0
+Dispositivo: Motorola G20
+Conexión: Estable
+
+Impacto de la Solución:
+La implementación de esta política de reintentos mejora la seguridad de la aplicación al:
+Reducir la Vulnerabilidad a Ataques de Fuerza Bruta: La restricción de intentos fallidos protege la aplicación contra intentos consecutivos de ingreso no autorizado.
+Mejorar la Experiencia del Usuario: El contador visual informa al usuario sobre el tiempo de espera, manteniéndolo informado y evitando frustraciones.
+Cumplir con los Estándares de Seguridad: Esta medida alinea la aplicación con las prácticas recomendadas de seguridad para autenticación.
+Etiquetas:
+#Seguridad #Login #PolíticaDeContraseña #ManejoDeErrores #ExperienciaDeUsuario #ManualTesting
+
+Comentarios Finales:
+El bug ha sido resuelto exitosamente. Se recomienda incluir esta lógica de reintentos en el manual de desarrollo y monitorear regularmente el comportamiento del sistema para asegurar que la política de bloqueo funcione correctamente en todas las versiones futuras.
+
+Fecha de Cierre:3/11/2024
+Cerrado por: Equipo de QA
+
+***
+# Informe de Resolución de Bug 005
+
+ID del Bug: BUG-TC036-005
+Título: El botón "Volver Atrás" no está implementado en la sección de Editar Perfil
+Estado: Cerrado
+Fecha de Resolución: 31/10/2024
+Resuelto por: Valentina Angeletti
+
+Descripción del Problema:
+En la sección de Editar Perfil de la aplicación, se observó la ausencia del botón "Volver Atrás", lo que dificulta la navegación del usuario al no contar con una manera clara de regresar a la pantalla anterior o al menú principal. Esta falta de funcionalidad afecta la experiencia del usuario, generando confusión y una percepción de navegación limitada.
+
+Causa Raíz:
+La implementación inicial de la interfaz de Editar Perfil no incluyó el botón de retroceso, lo que impide al usuario regresar fácilmente. Este fallo en el diseño de la interfaz fue causado por una omisión en los requisitos de la pantalla de edición de perfil.
+
+Acciones Tomadas:
+Adición del Botón "Volver Atrás" en la Interfaz:
+Se agregó un botón de retroceso en la barra de herramientas de la pantalla de Editar Perfil.
+El botón se implementó usando los componentes estándar de navegación de Android Studio en Java, asegurando su compatibilidad con la arquitectura de la aplicación.
+Funcionalidad de Navegación:
+Se programó el botón para que, al hacer clic, lleve al usuario de regreso a la sección anterior o al menú principal.
+Se incluyó una verificación para asegurar que el botón funcione de manera consistente en diferentes resoluciones de pantalla y dispositivos.
+Pruebas de Navegación y UI:
+Se realizaron pruebas en varios dispositivos Android para validar que el botón es visible y funcional en diferentes resoluciones y tamaños de pantalla.
+Se probó el flujo de navegación para confirmar que el usuario puede regresar sin problemas desde Editar Perfil a la pantalla de Perfil o el menú principal.
+Actualización de la Aplicación:
+Se liberó una actualización de la aplicación que incluye el botón de retroceso en la pantalla de Editar Perfil.
+
+Resultados de la Prueba:
+Caso Positivo:
+El botón "Volver Atrás" es visible y permite al usuario regresar sin problemas a la pantalla anterior.
+La navegación es fluida y se ajusta correctamente a diversas resoluciones de pantalla.
+
+
+
+
+Entorno de Prueba:
+Sistema Operativo: Android 13
+Versión de la App: v1.0
+Dispositivo: Samsung Galaxy A12
+Conexión: Wi-Fi
+
+Impacto de la Solución:
+La inclusión del botón de retroceso mejora la experiencia de usuario al:
+Facilitar la Navegación: Los usuarios pueden regresar fácilmente a la pantalla de Perfil o el menú principal, lo que reduce la confusión y mejora la usabilidad.
+Incrementar la Satisfacción del Usuario: Proporciona una interfaz de usuario más intuitiva, lo que favorece la percepción de la aplicación como fácil de usar y bien estructurada.
+
+Etiquetas:
+#Funcional #UI #Usabilidad #Navegación #EditarPerfil #ExperienciaDeUsuario #ManualTesting
+
+Comentarios Finales:
+Este bug ha sido solucionado exitosamente. Se recomienda realizar revisiones periódicas de la funcionalidad de navegación para mantener la usabilidad de la aplicación en futuras versiones. Además, se sugiere documentar esta mejora en el manual de diseño para futuras actualizaciones de la interfaz.
+
+Fecha de Cierre: 4/11/2024
+Cerrado por: Equipo de QA
+
+***
