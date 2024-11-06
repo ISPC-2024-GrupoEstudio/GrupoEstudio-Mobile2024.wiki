@@ -1,0 +1,208 @@
+# Informe de Resolución de Bug 001
+
+ID del Bug: BUG-TC006-001
+Título: El sistema permite el registro de usuario con datos inválidos
+Estado: Cerrado
+Fecha de Resolución: 22/10/2024
+Resuelto por: Milena Gimenez
+
+
+Descripción del Problema:
+
+La aplicación permitía el registro de usuarios con datos inválidos, como nombres y apellidos con caracteres numéricos, un DNI de longitud incorrecta, y correos electrónicos con formato incorrecto. Esta falta de validación comprometía la integridad de los datos en la base de datos y afectaba la experiencia de usuario, ya que los usuarios podían ingresar información incorrecta sin ser notificados.
+
+Causa Raíz:
+
+Durante el desarrollo inicial del formulario de registro, no se incluyeron validaciones específicas para los campos de nombre, apellido, DNI y correo electrónico. Esto permitía que datos inválidos fueran procesados y almacenados sin restricciones.
+
+Acciones Tomadas:
+
+ - Implementación de Validaciones en el Registro:
+  - Se añadió una verificación para evitar caracteres numéricos en los campos de nombre y apellido.
+- Se estableció una validación de longitud para el campo DNI, asegurando que cumpla con el formato requerido.
+ - Se implementaron validaciones de formato para el campo de correo electrónico, garantizando que cumpla con los estándares de email.
+
+    Mensajes de Error Específicos:
+        Se desarrollaron mensajes de error claros que informan al usuario sobre la invalidez de los datos ingresados en cada campo.
+        La interfaz de usuario se actualizó para mostrar estos mensajes en tiempo real cuando se detectan datos incorrectos.
+
+    Pruebas Manuales de Validación:
+        Se realizaron pruebas exhaustivas para garantizar que la funcionalidad de registro no permita datos inválidos en ningún campo.
+        Se confirmó que los mensajes de error se muestran de manera adecuada para cada tipo de error.
+
+    Actualización de la Aplicación:
+        Se lanzó una nueva versión de la aplicación que incluye estas validaciones mejoradas en el formulario de registro.
+
+Resultados de la Prueba:
+
+Caso Positivo:
+El registro se completa exitosamente cuando el usuario ingresa datos válidos en todos los campos.
+La aplicación ahora rechaza cualquier intento de registro con información incorrecta.
+
+Caso Negativo:
+Si se ingresan caracteres numéricos en el campo de nombre o apellido, aparece un mensaje: "El nombre y apellido no pueden contener números."
+Si el DNI excede la longitud permitida, se muestra: "El DNI debe tener la longitud correcta."
+Si el correo electrónico no tiene el formato adecuado, aparece: "El formato del correo electrónico no es válido."
+
+Evidencia:
+
+https://drive.google.com/drive/folders/1OkS8t5r_dYgEpAC-ii3E8YlxRkj-iW2D
+
+Los mensajes de error para cada tipo de validación fallida.
+El proceso de registro exitoso con datos válidos.
+La mejora en la estabilidad del sistema tras la implementación de estas validaciones.
+
+Entorno de Prueba:
+
+Sistema Operativo: Android 14
+Versión de la App: v1.1
+Dispositivo: Samsung Galaxy S21
+Conexión: Estable (Wi-Fi)
+
+Impacto de la Solución:
+
+La solución incrementa la calidad de los datos almacenados en la base de datos al:
+
+Mejorar la Integridad de Datos: Solo se permite el ingreso de información válida, evitando datos corruptos o inválidos.
+Aumentar la Usabilidad: Los usuarios reciben retroalimentación clara y oportuna, lo cual mejora su experiencia y facilita el proceso de registro.
+Evitar Problemas en Análisis de Datos: Al asegurar que los datos en la base son correctos, se evita que datos erróneos impacten en análisis y reportes.
+
+Etiquetas:
+
+#Funcional #Validación #RegistroUsuario #ManejoDeErrores #IntegridadDeDatos #Estabilidad #Seguridad
+
+Comentarios Finales:
+
+Este bug ha sido resuelto satisfactoriamente. Se recomienda revisar regularmente los campos de entrada críticos en futuras versiones para mantener la calidad de los datos. Además, se sugiere documentar estas validaciones en el manual de desarrollo como referencia para el equipo.
+
+Fecha de Cierre: 22/10/2024
+Cerrado por: Equipo de QA
+
+
+***
+# **Informe de Resolución de Bug 002**
+
+**ID del Bug: BUG-TC010-002**
+**Título**: La descripción del producto no aparece al seleccionar un producto individual
+**Estado**: Cerrado
+**Fecha de Resolución**: 05/11/2024
+**Resuelto por**: Florencia Noel Carrillo
+**TK relacionado a la corrección del Bug**: TK62 #145 
+
+
+**Descripción del Problema:**
+
+Al seleccionar un producto individual en la sección de productos de la aplicación, la descripción del mismo no se muestra en la pantalla de detalles. Esta falta de información afecta la experiencia del usuario, ya que impide que el usuario obtenga una visión completa del producto antes de realizar una posible compra.
+
+**Causa Raíz:**
+
+Se identificó que el problema estaba relacionado con un fallo en la carga del modelo de datos en el backend, específicamente en la API que gestiona los detalles de productos individuales. La respuesta de la API omitía el campo de descripción, lo que provocaba que la interfaz no pudiera mostrar esta información.
+
+**Acciones Tomadas:**
+ Corrección en la API de Productos:
+ Se ajustó el modelo de datos en el backend para incluir el campo de descripción en la respuesta de la API.
+ Se realizó una revisión de la lógica de conexión con la base de datos para asegurar que el campo de descripción esté presente y correctamente cargado.
+
+**Actualización en el Frontend:**
+  -Se realizó una modificación en el frontend para que la descripción del producto sea visible en la pantalla de detalles cuando esté disponible en la respuesta de la API.
+  -Se agregaron mensajes de error para gestionar los casos en los que la descripción no esté disponible, alertando al usuario de manera adecuada.
+
+**Pruebas Manuales y de API:**
+  -Se llevaron a cabo pruebas manuales para asegurar que la descripción del producto aparece correctamente para cada producto seleccionado.
+ -Se verificaron los endpoints de la API con herramientas de prueba para confirmar que el campo de descripción está presente en todas las respuestas de productos individuales.
+
+ **Actualización de la Aplicación:**
+  -Se lanzó una actualización de la aplicación que incluye la corrección de la visualización de la descripción del producto.
+
+**Resultados de la Prueba:**
+
+Caso Positivo:
+  -La descripción del producto se muestra correctamente cuando se selecciona un producto en la lista.
+  -La información completa del producto, incluida la descripción, aparece en la pantalla de detalles sin errores.
+
+**Evidencia**:
+
+![Image](https://github.com/user-attachments/assets/3e02b54c-75fb-491e-b3e4-b85f612aa4cf)
+![Image](https://github.com/user-attachments/assets/134a0f0a-edcb-4942-9faf-80b8a170610c)
+![Image](https://github.com/user-attachments/assets/83dddedb-ef91-4ea1-bf75-4bbc1916ae59)
+
+
+
+**Entorno de Prueba:**
+
+Sistema Operativo: Android 14
+Versión de la App: v1.1
+Dispositivo: Samsung Galaxy S10
+Conexión: Wi-Fi
+
+**Impacto de la Solución:**
+
+-La solución mejora la experiencia de usuario al:
+
+Asegurar la Disponibilidad de Información Completa: Los usuarios ahora pueden ver la descripción completa de cada producto, lo que facilita la toma de decisiones.
+Optimizar la Experiencia de Usuario: Se ofrece una experiencia de compra más confiable y completa, lo que puede ayudar a reducir las tasas de abandono y mejorar la satisfacción del usuario.
+
+**Etiquetas**:
+
+#Funcional #Regresión #Usabilidad #InformaciónCompleta #ExperienciaDeUsuario
+
+**Comentarios Finales:**
+
+El bug ha sido resuelto satisfactoriamente. Se recomienda monitorear regularmente la conexión con la base de datos para evitar problemas similares en futuras actualizaciones. Además, se sugiere documentar esta lógica en el manual de desarrollo y realizar pruebas de regresión para asegurar la consistencia en futuras versiones.
+
+Fecha de Cierre: 05/11/2024
+Cerrado por: Equipo de QA
+
+***
+# ***Informe de Resolución de Bug 003***
+**ID del Bug: BUG-TC035-003**
+**Título**: El ícono del ojo para visualizar la contraseña no estaba implementado.
+**Estado**: Cerrado
+**Fecha de Resolución**: 02/11/24
+**Resuelto por**: Milena Gimenez
+
+***Descripción del Problema:***
+El ícono del ojo que permite alternar entre mostrar y ocultar la contraseña no estaba presente en la pantalla de inicio de sesión. Esto afectaba la usabilidad y la experiencia del usuario durante el proceso de autenticación.
+
+***Causa Raíz:***
+Se identificó que el componente del ícono no fue implementado en el frontend durante la fase de desarrollo inicial. La funcionalidad no estaba incluida en el código relacionado con la interfaz del campo de contraseña.
+
+***Acciones Tomadas:***
+Implementación del Ícono: Se agregó el ícono del ojo al campo de contraseña en la pantalla de inicio de sesión.
+Asignación de Eventos: Se implementaron los eventos de clic para alternar entre mostrar y ocultar la contraseña.
+Pruebas Manuales: Se realizaron pruebas manuales para verificar que la funcionalidad se comporta según lo esperado.
+Pruebas de Revisión: El equipo de QA validó el caso utilizando la API de pruebas.
+
+***Resultados de la Prueba:***
+Caso Positivo:
+Al hacer clic en el ícono de ojo, la contraseña se muestra en texto claro.
+Al volver a hacer clic, la contraseña se oculta nuevamente como puntos o asteriscos.
+Caso Negativo:
+Se verificó que la visibilidad de la contraseña no permanece activa por defecto.
+Al recargar la pantalla, la contraseña permanece oculta por seguridad.
+
+***Evidencia:***
+Se adjunta captura de pantalla que muestra el comportamiento esperado del ícono del ojo y su correcta implementación.
+![Image](https://github.com/user-attachments/assets/d1d33bd2-67e3-4d1a-9d54-f73b0fb09db7)
+
+
+
+***Entorno de Prueba:***
+Sistema Operativo: Android 14
+Versión de la App: v1.0
+Dispositivo: Samsung Galaxy S10
+Conexión: Wi-Fi
+
+*Impacto de la Solución:*
+La usabilidad del campo de contraseña se ha mejorado, permitiendo a los usuarios alternar entre mostrar y ocultar la contraseña. Esto reduce la probabilidad de errores de entrada y mejora la experiencia del usuario.
+
+***Etiquetas:***
+#Funcional #Usabilidad #UI #PasswordVisibility #ManualTesting #Seguridad
+
+***Comentarios Finales:***
+Este bug ha sido resuelto satisfactoriamente. La funcionalidad del ícono del ojo ya está operativa y fue aprobada por el equipo de QA. Se recomienda mantener esta funcionalidad en futuras versiones y documentar su lógica en el manual de desarrollo.
+
+Fecha de Cierre: 02/11/24
+Cerrado por: Milena Gimenez
+
+***
