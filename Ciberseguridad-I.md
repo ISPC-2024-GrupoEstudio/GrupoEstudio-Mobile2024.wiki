@@ -530,6 +530,9 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 **Política de Seguridad Relevante:**
 - **Protección contra XSS (Cross-Site Scripting):** Filtrado y validación de entradas del usuario para prevenir ataques XSS.
+- Objetivo Medible: Todas las entradas de texto deben ser sanitizadas y almacenadas de manera segura.
+- Responsable: Equipo de Desarrollo.
+- Frecuencia de Revisión: Mensual.
 
 ---
 
@@ -541,6 +544,12 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 **Política de Seguridad Relevante:**
 - **Cifrado de comunicaciones (SSL/TLS):** Todo tráfico entre el cliente y el servidor debe estar cifrado con HTTPS.
+
+- Objetivo Medible: Garantizar que el 100% del tráfico entre el cliente y el servidor esté cifrado mediante HTTPS.
+
+- Responsable: DevOps y Equipo de Infraestructura.
+
+- Frecuencia de Revisión: Monitoreo continuo y revisión trimestral.
 
 ---
 
@@ -554,6 +563,12 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 **Política de Seguridad Relevante:**
 - **Control de sesión y autenticación:** Uso de tokens de sesión o JWT (JSON Web Tokens) para autenticar usuarios y garantizar la seguridad en la sincronización del carrito.
 
+- Objetivo Medible: Uso de tokens de sesión o JWT para autenticar y sincronizar el carrito exclusivamente para usuarios autenticados.
+
+- Responsable: Equipo de Seguridad y Desarrollo Backend.
+
+- Frecuencia de Revisión: Revisión bimestral de autenticación y sesiones.
+
 ---
 
 ### 4. ID: #US04 Contacto
@@ -566,7 +581,11 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 **Política de Seguridad Relevante:**
 - **Cifrado de datos (en tránsito y en reposo):** Los datos del formulario deben estar protegidos con cifrado, tanto al ser enviados (HTTPS) como al ser almacenados.
 - **Validación de entrada:** Filtrar y validar las entradas para evitar ataques de inyección.
+- Objetivo Medible: Cifrar con HTTPS los datos enviados y almacenarlos con cifrado AES256.
 
+- Responsable: Equipo de Desarrollo y Seguridad.
+
+- Frecuencia de Revisión: Revisión semestral de políticas de cifrado.
 ---
 
 ### 5. ID: #US05 Registro
@@ -580,6 +599,11 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 - **Almacenamiento seguro de contraseñas:** Las contraseñas deben ser almacenadas utilizando técnicas de hashing seguras como bcrypt o Argon2.
 - **Verificación de email:** Implementar un proceso de verificación de email como medida adicional de seguridad.
 
+- Objetivo Medible: Almacenar las contraseñas utilizando hashing seguro (p.ej., bcrypt o Argon2).
+
+- Responsable: Equipo de Seguridad y Backend.
+
+-Frecuencia de Revisión: Revisión anual del sistema de almacenamiento seguro de contraseñas 
 ---
 
 ### 6. ID: #US06 Login
@@ -592,6 +616,12 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 **Política de Seguridad Relevante:**
 - **Autenticación segura con tokens JWT:** Implementar autenticación basada en JWT para proteger el acceso a las funcionalidades de la aplicación.
 - **Protección contra ataques de fuerza bruta:** Limitar intentos de inicio de sesión y enviar notificaciones ante intentos sospechosos.
+
+- Objetivo Medible: Limitar los intentos de inicio de sesión a tres fallidos, bloqueando el acceso por 5 minutos.
+
+- Responsable: Equipo de Seguridad y Desarrollo Backend.
+
+- Frecuencia de Revisión: Revisar trimestral de la política de autenticación y protección contra fuerza bruta.
 
 ---
 
@@ -606,6 +636,12 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 - **Cifrado de datos personales:** Los datos personales deben ser cifrados y accesibles solo para el usuario autenticado.
 - **Control de acceso basado en roles:** Garantizar que solo el usuario autenticado pueda acceder a su información personal.
 
+- Objetivo Medible: Asegurar que solo el usuario autenticado pueda acceder a su información mediante cifrado y validación de permisos.
+
+- Responsable: Equipo de Seguridad.
+
+- Frecuencia de Revisión: Revisión trimestral del control de acceso y cifrado de datos.
+
 ---
 
 ### 8. ID: #US08 Menú de Navegación
@@ -617,6 +653,12 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 
 **Política de Seguridad Relevante:**
 - **Autorización dinámica:** Controlar el acceso a las diferentes opciones del menú según el estado de autenticación del usuario.
+
+- Objetivo Medible: Restringir las opciones del menú para usuarios autenticados y deshabilitar opciones como "Registro" para usuarios ya autenticados.
+
+- Responsable: Equipo de Desarrollo Frontend.
+
+- Frecuencia de Revisión: Revisión bimestral del control de acceso dinámico
 
 ---
 
@@ -630,6 +672,12 @@ Este documento detalla la interrelación entre las historias de usuario del proy
 **Política de Seguridad Relevante:**
 - **Autenticación segura con JWT:** Implementar control de acceso basado en tokens JWT para proteger los recursos sensibles.
 - **Revocación de tokens:** Implementar revocación de tokens en caso de cierre de sesión o detección de un token comprometido
+
+-Objetivo Medible: Implementar y monitorear la revocación de tokens en caso de cierre de sesión o detección de token comprometido.
+
+- Responsable: Equipo de Seguridad y Backend.
+
+- Frecuencia de Revisión: Revisión trimestral de la gestión y seguridad de tokens JWT.
 
  ***
 
