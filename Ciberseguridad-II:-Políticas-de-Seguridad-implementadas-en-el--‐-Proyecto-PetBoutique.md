@@ -238,6 +238,33 @@ Las sesiones se cierran automáticamente tras un periodo de inactividad.
 En la creación de la cuenta, los usuarios deben cumplir con la política de complejidad para garantizar una contraseña fuerte y segura.
 
 ### 9. Relación con Casos de Prueba de Seguridad
+###  TC006 - Registro de Usuario con datos inválidos
+**Relación con la Seguridad**
+
+**Prevención de Inyecciones y Datos No Sanitizados:**
+-La entrada de datos incorrectos, como nombres o apellidos que consisten en números o campos de DNI y correos con tipos incorrectos, puede ser una puerta de entrada para ataques como la inyección de SQL o intentos de XSS.
+-Al validar estos datos en el registro, el sistema asegura que solo información esperada (por ejemplo, nombres en letras, correos válidos) ingrese a la base de datos, reduciendo la posibilidad de que se envíen datos maliciosos.
+
+**Validación de Entradas para Evitar Errores en la Base de Datos:**
+ **La integridad de los datos es fundamental para la seguridad del sistema**. Permitir que se registren datos inválidos podría llevar a problemas de integridad en la base de datos, facilitando el almacenamiento de datos corruptos.
+-Al asegurar que solo datos bien formateados se almacenan, el sistema previene problemas que podrían ser aprovechados por atacantes para manipular el sistema o corromper la base de datos.
+
+-Protección contra Pruebas de Fuerza Bruta y Creación de Cuentas Masivas:
+-Validar las entradas en el registro también impide que bots o atacantes creen cuentas falsas utilizando datos mal formateados, protegiendo al sistema de ataques de fuerza bruta en el proceso de creación de cuentas.
+-_Esta medida también ayuda a mantener la integridad del sistema al no permitir la creación masiva de cuentas que pudieran saturar el sistema o servir como base para otros ataques._
+
+**Mensajes de Error Específicos y Claros:**
+-Mostrar mensajes de error específicos para cada tipo de entrada inválida es esencial en ciberseguridad, ya que no se revela información innecesaria que podría ser utilizada por un atacante para entender cómo funciona el sistema.
+-Esto también ayuda a mejorar la experiencia de usuario, asegurando que solo los usuarios legítimos y bien intencionados reciban la información necesaria para corregir errores, sin dar detalles que puedan ayudar a atacantes.
+
+**Importancia del Caso de Prueba para la Seguridad**
+
+**El caso de prueba (TC006) es crítico** para la **seguridad **y se alinea con las políticas de validación de entrada y sanitización de datos. Con esta prueba, se garantiza que:
+
+* Solo datos válidos ingresen en la base de datos.
+* Se minimicen riesgos de ataques relacionados con la inyección de código o datos corruptos.
+* Se preserve la integridad del sistema al no permitir información incompleta o incorrecta.
+* El sistema mantenga una postura segura y profesional, evitando el almacenamiento de datos maliciosos.
 1. Autenticación y Protección de Acceso
 Política: Autenticación con JWT y expiración de tokens.
 Casos de Prueba:
