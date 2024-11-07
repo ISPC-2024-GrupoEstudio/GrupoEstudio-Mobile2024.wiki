@@ -93,6 +93,7 @@ Esta funcionalidad se maneja en la pantalla de inicio de sesión en el frontend,
 Se utiliza una variable en el controlador de inicio de sesión para contar los intentos fallidos y mostrar un mensaje adecuado.
 ###### Función de Seguridad: 
 Mostrar un mensaje tras varios intentos fallidos ayuda a disuadir ataques y permite al usuario reconocer comportamientos sospechosos.
+![image](https://github.com/user-attachments/assets/463c8172-3997-4782-afb5-19b5032afd44)
 
 #### Almacenamiento Seguro de Tokens JWT
 ###### Descripción:
