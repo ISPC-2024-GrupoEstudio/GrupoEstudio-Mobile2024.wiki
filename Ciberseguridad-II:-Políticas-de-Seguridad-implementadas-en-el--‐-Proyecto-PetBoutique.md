@@ -33,6 +33,8 @@ Las validaciones de entrada están implementadas en serializers.py, donde se def
  En los serializadores también se implementan reglas para cada campo, asegurando que se cumplan ciertos criterios (como longitud, tipo de datos y formato). Esto previene que datos maliciosos lleguen a las consultas del ORM.
 ##### Función de Seguridad:
 Esta validación garantiza que los datos enviados a través de la API sean apropiados y que no incluyan caracteres o patrones que puedan comprometer la seguridad del sistema.
+![Screenshot 2024-11-06 233658](https://github.com/user-attachments/assets/b0791f44-2c77-4103-8fe6-a5ca73ac33a6)
+
 ###  2.2 Fuerza Bruta y Ataques de Contraseñas
 ##### Descripción del Ataque: 
 Los ataques de fuerza bruta consisten en intentos repetidos de adivinar credenciales de acceso, lo que podría dar acceso no autorizado a cuentas de usuario si las contraseñas son débiles o si no hay mecanismos de control de intentos fallidos
