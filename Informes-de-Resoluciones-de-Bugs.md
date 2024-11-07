@@ -373,7 +373,7 @@ Cerrado por: Valentina Angeletti
 
 ***
 
-*Informe de Resolución de Bug 007*
+# *Informe de Resolución de Bug 007*
 *ID del Bug: BUG-TC038-007*
 *Título*: Validación del campo DNI en el formulario de registro
 *Estado*: Cerrado
