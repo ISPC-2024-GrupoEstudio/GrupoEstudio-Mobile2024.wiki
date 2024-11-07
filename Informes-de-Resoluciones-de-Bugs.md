@@ -328,3 +328,97 @@ Fecha de Cierre: 4/11/2024
 Cerrado por: Equipo de QA
 
 ***
+# **Informe de Resolución de Bug 006**
+
+ID del Bug: BUG-TC037-006
+Título: La foto de perfil no permanece guardada al navegar entre secciones
+Estado: Cerrado
+Fecha de Resolución: 06/11/2024
+Resuelto por: Valentina Angeletti
+
+
+**Descripción del Problema:**
+Después de agregar una foto de perfil en la sección Editar Perfil y guardar los cambios, la foto de perfil no permanecía guardada al navegar entre diferentes secciones de la aplicación. Esta inconsistencia afectaba la experiencia del usuario al no mantener los datos visuales de su perfil de manera persistente.
+
+**Causa Raíz:**
+El problema surgió debido a que la foto de perfil no se actualizaba correctamente en la base de datos. La aplicación no estaba recuperando y mostrando la imagen guardada al regresar a la sección Perfil.
+
+**Acciones Tomadas:**
+
+- Actualización de la Base de Datos: Se implementó un proceso para asegurar que la foto de perfil se actualice correctamente en la base de datos al guardar los cambios.
+- Recuperación de Datos: Se modificó la lógica de la aplicación para que recupere y muestre la foto de perfil desde la base de datos cada vez que el usuario accede a la sección Perfil.
+- Pruebas Manuales: Se realizaron pruebas manuales para verificar que la foto de perfil se mantenga visible y guardada al navegar entre diferentes secciones de la aplicación.
+
+**Resultados de la Prueba:**
+- Caso Positivo:
+    - Al guardar una nueva foto de perfil, esta permanece visible y guardada al navegar entre secciones y al regresar a la sección Perfil.
+
+**Entorno de Prueba:**
+
+Versión de la App: v1.0
+Dispositivo: Samsung Galaxy A12
+Conexión: Wi-Fi
+
+**Impacto de la Solución:**
+La solución implementada asegura que la foto de perfil se mantenga persistente y visible, mejorando la consistencia visual del perfil de usuario y la confianza en la aplicación al garantizar que los cambios se guardan correctamente.
+
+**Etiquetas:**
+#Funcional #UI #Usabilidad #EditarPerfil #Navegación #Persistencia
+
+**Comentarios Finales:**
+El bug ha sido resuelto de forma satisfactoria. La funcionalidad de persistencia de la foto de perfil está operativa y ha sido aprobada por el equipo de QA. Se recomienda documentar este proceso de actualización y recuperación de datos en el manual de desarrollo para futuras referencias.
+
+Fecha de Cierre: 06/11/2024
+Cerrado por: Valentina Angeletti
+
+***
+
+*Informe de Resolución de Bug 007*
+*ID del Bug: BUG-TC038-007*
+*Título*: Validación del campo DNI en el formulario de registro
+*Estado*: Cerrado
+*Fecha de Resolución:* 05/11/2024
+*Resuelto por:* Florencia Castelucci
+
+*Descripción del Problema:*
+La aplicación se cerraba inesperadamente al hacer clic en "Registrar" cuando el campo DNI estaba vacío. Este error impactaba directamente en la estabilidad de la aplicación y afectaba la experiencia del usuario en el proceso de registro.
+
+*Causa Raíz:*
+El problema surgió debido a la falta de validaciones en el campo DNI del formulario de registro, permitiendo que el usuario intentara registrar datos incompletos o incorrectos en ese campo.
+
+*Acciones Tomadas:*
+Implementación de Validaciones: Se añadieron validaciones en el formulario de registro para el campo DNI que:
+
+- Aseguran que el campo no esté vacío.
+- Restringen el ingreso de caracteres no numéricos.
+- Verifican la longitud correcta del DNI.
+
+Manejo de Errores: Se mostraron mensajes de error específicos cuando el campo DNI está vacío, contiene caracteres no numéricos o tiene una longitud incorrecta.
+*Pruebas Manuales*: Se realizaron pruebas manuales para verificar que las validaciones se comporten como se espera y que el registro se complete solo con datos válidos.
+
+*Resultados de la Prueba:*
+
+  *Caso Positivo:*
+     Al ingresar un DNI válido, el registro se completa sin problemas.
+  *Caso Negativo:*
+     Si el campo DNI está vacío, contiene caracteres no numéricos o no cumple con la longitud esperada, el sistema muestra mensajes de error claros y evita el registro.
+
+
+*Entorno de Prueba:*
+
+ 
+ Versión de la App: v1.0
+ Dispositivo: Motorola G20
+ Conexión: Estable
+
+*Impacto de la Solución:*
+La implementación de estas validaciones asegura que el campo DNI contenga únicamente datos válidos antes de proceder con el registro, mejorando la integridad de los datos en la base de datos y optimizando la experiencia del usuario al prevenir el cierre inesperado de la aplicación.
+
+*Etiquetas*:
+#Funcional #Validación #UI #Registro #Seguridad #IntegridadDeDatos #ManualTesting
+
+*Comentarios Finales:*
+El bug ha sido resuelto de forma satisfactoria. La funcionalidad de validación en el campo DNI está operativa y ha sido aprobada por el equipo de QA. Se recomienda mantener esta lógica de validación en futuras versiones y documentarla en el manual de desarrollo.
+
+*Fecha de Cierre: 05/11/2024*
+*Cerrado por: Florencia Castelucci*
