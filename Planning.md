@@ -199,3 +199,56 @@ Se resolvieron dudas en cuanto al entorno virtual para que todos los integrantes
 - Tener funcionando Django en cada maquina.
 - Poder tener la conexión de cada sección con API rest para semana siguiente.
 
+# Meet Planning - 17/4/2025
+
+## Resumen  
+Se realizó una meet planning el 17/4/2025. Durante la reunión se discutieron y analizaron los avances y pendientes de los dos proyectos (web y móvil). Se trabajó en la redacción de nuevas historias de usuario basadas en las funcionalidades que aún necesitan mejoras o implementación. Además, se reorganizó la estructura de trabajo para el año, se crearon milestones y nuevos tableros de proyecto en GitHub para una mejor gestión.  
+También se comenzó con la redacción de documentación técnica y funcional para ambos proyectos, con el fin de dejar registro claro del funcionamiento, estructura y requerimientos.
+
+## Detalles
+
+**Fecha:** 17/4/2025
+
+**Integrantes:**
+
+- **Florencia Castelucci**  
+  GitHub: [FlorCastelucci](https://github.com/FlorCastelucci)  
+  Rol: Scrum master
+
+- **Florencia Noel Carrillo**  
+  GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo)  
+  Rol: Desarrollador
+
+- **Valentina Balladares**  
+  GitHub: [valenblls18](https://github.com/valenblls18)  
+  Rol: Desarrollador
+
+- **Valentina Angeletti**  
+  GitHub: [ValeAngeletti](https://github.com/ValeAngeletti)  
+  Rol: Desarrollador
+
+- **Milena Nicole Gimenez**
+  - GitHub: [MilenaGimenez](https://github.com/MilenaGimenez) - Desarrollador
+
+## Discusión  
+Durante la reunión se discutió lo siguiente:
+
+- **Revisión de Proyectos:** Se revisaron los avances de los proyectos tanto en su versión web como móvil.
+  
+- **Historias de Usuario:** Se redactaron nuevas historias de usuario basadas en funcionalidades que necesitan mejoras o aún no han sido implementadas.
+  
+- **Organización de Repositorios:** Se propuso una nueva estructura para organizar los repositorios este año, con el objetivo de mejorar la colaboración y el seguimiento de avances.
+  
+- **Tableros y Milestones:** Se actualizaron y crearon nuevos tableros de proyecto y milestones en GitHub para planificar los próximos sprints y tareas individuales.
+
+- **Redacción de Documentación:** Se comenzó a escribir documentación técnica y funcional para definir mejor el alcance de cada parte del proyecto y facilitar futuras implementaciones.
+
+## Acciones
+
+- **Redacción de historias de usuario:** Basadas en mejoras pendientes de ambos proyectos.
+- **Creación de nuevos milestones:** Para organizar las funcionalidades a implementar.
+- **Estructuración de tableros de proyecto:** Tanto para frontend (web Angular) como para mobile (Android Studio).
+- **Reorganización del flujo de trabajo:** Para mejorar la eficiencia y distribución de tareas entre los integrantes.
+- **Inicio de documentación:** Técnicamente se comenzó a documentar estructura, roles, endpoints y funcionalidades clave de ambos proyectos.
+
+
