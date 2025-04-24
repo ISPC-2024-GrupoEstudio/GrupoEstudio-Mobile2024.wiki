@@ -11,9 +11,6 @@
 4. **Valentina Angeletti**  
    GitHub: [ValeAngeletti](https://github.com/ValeAngeletti) - Desarrollador
 
-5. **Valentina Balladares**
-   GitHub: [valenblls18](https://github.com/valenblls18) - Desarrollador
-
 
 
 
