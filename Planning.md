@@ -251,4 +251,47 @@ Durante la reunión se discutió lo siguiente:
 - **Reorganización del flujo de trabajo:** Para mejorar la eficiencia y distribución de tareas entre los integrantes.
 - **Inicio de documentación:** Técnicamente se comenzó a documentar estructura, roles, endpoints y funcionalidades clave de ambos proyectos.
 
+# Meet Planning - 21/05/2025
 
+## Resumen  
+Se realizó una meet planning el 21/05/2025 para organizar el comienzo del proceso de desarrollo (codeo) de las issues ya asignadas. Durante la reunión se agregaron nuevas tareas (issues) y tarjetas (TKs) que no estaban previamente cargadas. Además, se definió como fecha objetivo el **29 de mayo** para la entrega de las primeras issues. También se realizaron actualizaciones y complementos en el documento EEE830.
+
+## Detalles
+
+**Fecha:** 21/05/2025
+
+**Integrantes:**
+
+- **Florencia Castelucci**  
+  GitHub: [FlorCastelucci](https://github.com/FlorCastelucci)  
+  Rol: Scrum master
+
+- **Florencia Noel Carrillo**  
+  GitHub: [FlorenciaCarrillo](https://github.com/FlorenciaCarrillo)  
+  Rol: Desarrollador
+
+- **Valentina Balladares**  
+  GitHub: [valenblls18](https://github.com/valenblls18)  
+  Rol: Desarrollador
+
+- **Valentina Angeletti**  
+  GitHub: [ValeAngeletti](https://github.com/ValeAngeletti)  
+  Rol: Desarrollador
+
+- **Milena Nicole Gimenez**  
+  GitHub: [MilenaGimenez](https://github.com/MilenaGimenez)  
+  Rol: Desarrollador
+
+## Discusión
+
+- **Inicio del proceso de desarrollo:** Se organizó la estructura de trabajo inicial para comenzar a codear las tareas asignadas previamente.
+- **Carga de nuevas tareas:** Se agregaron TKs e issues nuevas que no estaban cargadas en GitHub.
+- **Definición de fechas clave:** Se estableció el **29/05** como fecha tentativa para la entrega de las primeras issues.
+- **Actualizaciones en documentación:** Se realizaron aportes y correcciones en el documento EEE830.
+
+## Acciones
+
+- Comienzo del desarrollo de las issues asignadas.
+- Creación de nuevas issues y TKs faltantes.
+- Organización del cronograma de entregas con fecha definida para las primeras tareas.
+- Edición y complemento del documento EEE830.
