@@ -1,4 +1,4 @@
-Adjunto plantilla de testing :
+Adjunto planilla de testing :
 
 [Planilla TEST CASES](https://docs.google.com/spreadsheets/d/168XNVdiUR-PFUxo5NAjGr4-yzQADiHeM/edit?gid=2024596366#gid=2024596366)
 
