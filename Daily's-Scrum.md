@@ -114,4 +114,19 @@
 * Valentina Balladares
 * Cristina Coradini
 
+# Daily del 26 de mayo de 2025
+
+**Resumen**  
+Nos juntamos a realizar los nuevos test cases de la planilla de testing. Se agregaron nuevos TCs vinculados al flujo de checkout, integración con Mercado Pago y visualización de cupones e historial de compras. También se buscó documentación sobre la integración de Mercado Pago en modo sandbox para la versión móvil. Además, se realizaron entregas de algunas historias de usuario (US).
+
+**Detalles**
+
+- **Fecha:** 26/05/25
+
+- **Integrantes:**  
+  * Florencia Castelucci  
+  * Florencia Noel Carrillo  
+  * Valentina Angeletti  
+  * Milena Nicole Gimenez   
+ 
 
