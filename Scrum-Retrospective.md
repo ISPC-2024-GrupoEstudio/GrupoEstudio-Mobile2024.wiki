@@ -46,7 +46,7 @@ Participantes:
 - Taoufik Saidi - Rol: Desarrollador.
 
 
-# Retrospectiva de SPRINT 2
+# Retrospectiva de SPRINT 2 2024
 
 Realizamos la retrospectiva con todos los miembros del equipo, donde cada uno tuvo la oportunidad de compartir sus experiencias y puntos de vista sobre el sprint.
 
@@ -82,3 +82,36 @@ Participantes:
 - Coradini Cristina - Rol: Desarrolladora.
 - Gimenez Milena Nicole - Rol: Desarrolladora.
 - Taoufik Saidi - Rol: Desarrollador.
+
+
+# 🌀 Retrospectiva de SPRINT 2 2025
+
+---
+
+## ✅ ¿Qué salió bien? ¿Qué debemos seguir haciendo? ¿Qué debemos celebrar? ¿Dónde avanzamos?
+- El equipo mantuvo **una excelente coordinación y comunicación**, logrando avanzar en paralelo sin trabas.
+- Se logró **entregar en tiempo y forma** gran parte del proyecto, a pesar de las exigencias externas.
+- Cada integrante **cumplió con sus responsabilidades**, mostrando compromiso y constancia.
+- Se mantuvo una buena **autonomía técnica** por parte de todos, resolviendo dudas sin frenar el progreso grupal.
+- La **planificación fue realista**, lo que permitió un flujo de trabajo sostenido y sin sobrecargas internas.
+
+---
+
+## ⚠️ ¿Qué salió mal? ¿Dónde tuvimos problemas? ¿Qué fue frustrante? ¿Qué nos detuvo?
+- Hubo **falta de tiempo para completar ciertos módulos**, debido a la carga académica de otras materias.
+- Algunas funcionalidades quedaron pendientes, no por falta de capacidad sino por **priorización de tiempos**.
+- Costó encontrar espacios comunes para trabajar presencialmente por los diferentes ritmos personales.
+
+---
+
+## 🔧 ¿Cómo debemos actuar? ¿Qué deberíamos cambiar? ¿Qué acciones específicas deberíamos tomar?
+- Reorganizar tareas pendientes para abordarlas antes de la **defensa final**.
+- Asignar responsables puntuales para terminar funcionalidades postergadas.
+- Aprovechar lo ya construido para evitar rehacer tareas o perder tiempo con pruebas innecesarias.
+
+---
+
+## 💡 ¿Qué ideas tenemos para el futuro? ¿Dónde hay oportunidades de mejora o crecimiento?
+- Establecer una hoja de ruta para después de la defensa con mejoras que nos gustaría sumar.
+- Hacer una revisión técnica general del código para detectar redundancias o posibles bugs ocultos.
+- Fortalecer las prácticas de control de versiones para que siempre se suban cambios consistentes y revisados.
