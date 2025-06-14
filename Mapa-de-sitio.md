@@ -1,19 +1,3 @@
-## 📱 Proyecto Móvil
+# Esquema de navegación App Movil
 
-**Home**
-- Vista principal del usuario
-
-**Productos**
-- Listado de productos disponibles
-- Detalles de cada producto
-
-**Contacto**
-- Formulario de contacto desde la app
-
-**Perfil de Usuario**
-- Ver información personal
-- Editar perfil
-
-**Autenticación**
-- Login
-- Registro
+![MAPA DEL SITIO - APP MOBILE-03](https://github.com/user-attachments/assets/e64996b6-d063-42e0-aba5-17410b6719c7)
